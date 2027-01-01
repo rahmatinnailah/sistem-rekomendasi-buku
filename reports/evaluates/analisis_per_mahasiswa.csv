@@ -1,0 +1,201 @@
+id_mhs,n_riwayat,n_topik_riwayat,target,topik_target,target_di_topik_favorit,target_di_topik_dominan_riwayat,topik_target_ada_di_rekomendasi,popularitas_target,hit,kelompok_riwayat
+M001,10,5,B161,rekayasa perangkat lunak,True,True,True,3,False,7+
+M002,8,4,B215,keamanan siber,False,False,True,6,False,7+
+M003,8,5,B190,rekayasa perangkat lunak,True,True,True,44,True,7+
+M004,11,5,B078,jaringan komputer,True,True,True,1,False,7+
+M005,5,4,B221,keamanan siber,False,False,False,1,False,4-6
+M006,5,4,B291,matematika komputasi,False,False,False,15,False,4-6
+M007,5,4,B165,rekayasa perangkat lunak,True,True,True,16,False,4-6
+M008,9,6,B148,pemrograman web,False,False,True,80,True,7+
+M009,3,2,B077,jaringan komputer,False,False,False,7,False,1-3
+M010,7,3,B302,matematika komputasi,True,True,True,4,False,7+
+M011,7,3,B265,grafika multimedia,False,False,False,1,False,7+
+M012,4,3,B171,rekayasa perangkat lunak,True,True,True,50,True,4-6
+M013,9,4,B193,keamanan siber,True,True,True,6,False,7+
+M014,3,2,B207,keamanan siber,True,True,True,9,False,1-3
+M015,6,4,B178,rekayasa perangkat lunak,True,True,True,2,False,4-6
+M016,3,2,B277,matematika komputasi,True,True,True,1,False,1-3
+M017,6,3,B121,pemrograman web,True,True,True,10,False,4-6
+M018,6,4,B150,pemrograman web,True,True,True,34,True,4-6
+M019,3,2,B130,pemrograman web,True,True,True,6,False,1-3
+M020,5,2,B096,jaringan komputer,True,True,False,0,False,4-6
+M021,6,2,B186,rekayasa perangkat lunak,True,True,True,7,False,4-6
+M022,6,3,B212,keamanan siber,True,True,True,1,False,4-6
+M023,11,5,B010,kecerdasan buatan,True,False,False,18,False,7+
+M024,11,4,B084,jaringan komputer,False,False,False,3,False,7+
+M025,3,3,B190,rekayasa perangkat lunak,False,True,True,44,True,1-3
+M026,8,3,B171,rekayasa perangkat lunak,True,True,True,50,True,7+
+M027,7,5,B298,matematika komputasi,True,True,False,14,False,7+
+M028,7,5,B234,grafika multimedia,True,False,False,13,False,7+
+M029,9,2,B273,matematika komputasi,True,True,False,3,False,7+
+M030,8,4,B282,matematika komputasi,False,False,False,1,False,7+
+M031,7,6,B150,pemrograman web,True,False,True,34,False,7+
+M032,4,3,B136,pemrograman web,True,True,True,2,False,4-6
+M033,9,5,B148,pemrograman web,False,False,False,80,False,7+
+M034,4,4,B139,pemrograman web,True,True,True,16,False,4-6
+M035,10,5,B263,grafika multimedia,True,True,True,2,False,7+
+M036,5,4,B230,grafika multimedia,False,False,False,0,False,4-6
+M037,6,3,B215,keamanan siber,False,False,False,6,False,4-6
+M038,5,2,B244,grafika multimedia,True,True,False,4,False,4-6
+M039,6,5,B193,keamanan siber,True,False,True,6,False,4-6
+M040,9,4,B056,basis data,False,True,False,6,False,7+
+M041,8,4,B192,keamanan siber,True,True,True,14,False,7+
+M042,3,2,B181,rekayasa perangkat lunak,False,False,True,4,False,1-3
+M043,5,2,B214,keamanan siber,True,True,True,59,True,4-6
+M044,3,3,B171,rekayasa perangkat lunak,False,False,False,50,False,1-3
+M045,4,3,B012,kecerdasan buatan,True,True,True,3,False,4-6
+M046,9,3,B117,pemrograman web,True,True,True,1,False,7+
+M047,4,4,B037,kecerdasan buatan,True,False,False,1,False,4-6
+M048,8,4,B031,kecerdasan buatan,False,False,True,11,False,7+
+M049,11,4,B127,pemrograman web,False,False,True,0,False,7+
+M050,9,4,B129,pemrograman web,False,True,True,1,False,7+
+M051,5,2,B245,grafika multimedia,False,False,False,5,False,4-6
+M052,7,3,B100,jaringan komputer,False,False,False,21,False,7+
+M053,8,3,B018,kecerdasan buatan,False,False,False,21,False,7+
+M054,10,4,B204,keamanan siber,False,False,False,0,False,7+
+M055,11,6,B182,rekayasa perangkat lunak,True,True,False,1,False,7+
+M056,11,6,B183,rekayasa perangkat lunak,True,True,True,3,False,7+
+M057,3,2,B148,pemrograman web,True,True,True,80,True,1-3
+M058,10,4,B056,basis data,False,False,False,6,False,7+
+M059,3,3,B100,jaringan komputer,False,False,False,21,False,1-3
+M060,11,6,B011,kecerdasan buatan,False,False,False,40,False,7+
+M061,6,3,B194,keamanan siber,True,True,True,6,False,4-6
+M062,11,4,B101,jaringan komputer,False,False,False,1,False,7+
+M063,11,3,B005,kecerdasan buatan,True,True,True,3,False,7+
+M064,10,4,B172,rekayasa perangkat lunak,False,False,True,11,False,7+
+M065,4,2,B190,rekayasa perangkat lunak,True,True,True,44,True,4-6
+M066,3,3,B171,rekayasa perangkat lunak,False,False,False,50,False,1-3
+M067,8,5,B026,kecerdasan buatan,True,True,True,15,False,7+
+M068,5,5,B199,keamanan siber,True,False,True,3,False,4-6
+M069,11,3,B053,basis data,False,False,False,8,False,7+
+M070,9,5,B019,kecerdasan buatan,True,True,False,1,False,7+
+M071,7,4,B078,jaringan komputer,True,False,True,1,False,7+
+M072,4,3,B298,matematika komputasi,True,True,True,14,False,4-6
+M073,9,4,B205,keamanan siber,True,True,True,2,False,7+
+M074,8,4,B105,jaringan komputer,False,False,False,2,False,7+
+M075,6,2,B010,kecerdasan buatan,False,False,False,18,False,4-6
+M076,8,3,B145,pemrograman web,True,True,True,1,False,7+
+M077,10,4,B262,grafika multimedia,False,False,False,3,False,7+
+M078,6,3,B150,pemrograman web,True,False,False,34,False,4-6
+M079,5,3,B274,matematika komputasi,True,True,True,2,False,4-6
+M080,5,2,B234,grafika multimedia,False,False,False,13,False,4-6
+M081,5,3,B135,pemrograman web,True,True,True,3,False,4-6
+M082,10,5,B058,basis data,True,False,False,33,False,7+
+M083,8,4,B025,kecerdasan buatan,True,True,True,1,False,7+
+M084,10,5,B077,jaringan komputer,True,True,True,7,False,7+
+M085,8,5,B181,rekayasa perangkat lunak,True,True,True,4,False,7+
+M086,4,4,B101,jaringan komputer,True,False,False,1,False,4-6
+M087,6,3,B148,pemrograman web,True,True,True,80,True,4-6
+M088,4,3,B108,jaringan komputer,True,True,True,5,True,4-6
+M089,3,3,B214,keamanan siber,True,True,True,59,True,1-3
+M090,7,3,B128,pemrograman web,True,True,True,6,False,7+
+M091,3,2,B181,rekayasa perangkat lunak,True,True,True,4,False,1-3
+M092,6,2,B177,rekayasa perangkat lunak,True,True,True,3,False,4-6
+M093,5,2,B291,matematika komputasi,True,True,True,15,False,4-6
+M094,6,2,B176,rekayasa perangkat lunak,False,False,False,2,False,4-6
+M095,7,4,B188,rekayasa perangkat lunak,False,False,False,6,False,7+
+M096,8,5,B049,basis data,True,True,True,3,False,7+
+M097,7,3,B065,basis data,True,True,True,4,False,7+
+M098,3,3,B077,jaringan komputer,True,False,False,7,False,1-3
+M099,3,2,B251,grafika multimedia,True,True,False,1,False,1-3
+M100,5,2,B192,keamanan siber,True,False,False,14,False,4-6
+M101,8,2,B090,jaringan komputer,True,True,False,0,False,7+
+M102,5,2,B235,grafika multimedia,True,True,True,0,False,4-6
+M103,11,6,B104,jaringan komputer,True,True,True,4,False,7+
+M104,10,4,B214,keamanan siber,False,False,False,59,False,7+
+M105,3,2,B088,jaringan komputer,True,False,False,2,False,1-3
+M106,7,5,B189,rekayasa perangkat lunak,True,True,True,3,False,7+
+M107,3,3,B192,keamanan siber,False,False,False,14,False,1-3
+M108,6,3,B053,basis data,True,True,False,8,False,4-6
+M109,10,2,B171,rekayasa perangkat lunak,False,False,False,50,False,7+
+M110,11,6,B274,matematika komputasi,True,True,True,2,False,7+
+M111,6,5,B128,pemrograman web,True,True,True,6,False,4-6
+M112,5,3,B215,keamanan siber,True,True,False,6,False,4-6
+M113,9,3,B148,pemrograman web,True,True,True,80,True,7+
+M114,5,4,B148,pemrograman web,True,True,True,80,True,4-6
+M115,5,4,B297,matematika komputasi,True,False,False,4,False,4-6
+M116,7,3,B114,jaringan komputer,True,True,True,7,False,7+
+M117,11,2,B183,rekayasa perangkat lunak,True,True,True,3,False,7+
+M118,3,3,B234,grafika multimedia,False,False,False,13,False,1-3
+M119,7,4,B025,kecerdasan buatan,False,False,False,1,False,7+
+M120,9,4,B018,kecerdasan buatan,True,True,True,21,False,7+
+M121,3,3,B237,grafika multimedia,True,True,False,2,False,1-3
+M122,3,2,B082,jaringan komputer,False,False,False,3,False,1-3
+M123,4,3,B264,grafika multimedia,True,False,False,2,False,4-6
+M124,8,4,B018,kecerdasan buatan,True,True,False,21,False,7+
+M125,11,6,B293,matematika komputasi,False,True,False,14,False,7+
+M126,4,3,B046,basis data,False,False,False,1,False,4-6
+M127,3,3,B262,grafika multimedia,True,True,False,3,False,1-3
+M128,9,5,B190,rekayasa perangkat lunak,True,True,True,44,True,7+
+M129,9,4,B012,kecerdasan buatan,True,True,True,3,False,7+
+M130,7,3,B121,pemrograman web,True,True,True,10,False,7+
+M131,9,5,B083,jaringan komputer,True,False,False,14,False,7+
+M132,6,3,B281,matematika komputasi,False,False,False,8,False,4-6
+M133,8,3,B125,pemrograman web,False,False,False,2,False,7+
+M134,9,5,B010,kecerdasan buatan,True,True,True,18,False,7+
+M135,6,4,B211,keamanan siber,True,True,True,1,False,4-6
+M136,6,4,B216,keamanan siber,True,True,False,1,False,4-6
+M137,10,5,B220,keamanan siber,False,False,False,1,False,7+
+M138,7,4,B113,jaringan komputer,True,False,False,2,False,7+
+M139,4,3,B255,grafika multimedia,True,False,False,5,False,4-6
+M140,9,3,B258,grafika multimedia,True,False,False,10,False,7+
+M141,8,5,B210,keamanan siber,False,False,False,1,False,7+
+M142,3,3,B192,keamanan siber,False,False,False,14,False,1-3
+M143,10,5,B142,pemrograman web,True,True,True,1,False,7+
+M144,11,3,B298,matematika komputasi,True,False,False,14,False,7+
+M145,7,3,B133,pemrograman web,True,True,True,7,False,7+
+M146,5,2,B109,jaringan komputer,True,True,True,1,False,4-6
+M147,4,2,B128,pemrograman web,True,True,True,6,False,4-6
+M148,6,3,B171,rekayasa perangkat lunak,False,False,True,50,True,4-6
+M149,11,4,B161,rekayasa perangkat lunak,True,True,True,3,False,7+
+M150,4,3,B279,matematika komputasi,False,False,False,7,False,4-6
+M151,7,3,B279,matematika komputasi,True,False,True,7,False,7+
+M152,6,3,B031,kecerdasan buatan,True,True,True,11,False,4-6
+M153,10,4,B185,rekayasa perangkat lunak,False,False,True,3,False,7+
+M154,4,2,B121,pemrograman web,True,True,True,10,False,4-6
+M155,11,4,B171,rekayasa perangkat lunak,True,True,True,50,True,7+
+M156,8,3,B281,matematika komputasi,True,True,True,8,False,7+
+M157,9,3,B192,keamanan siber,False,False,False,14,False,7+
+M158,9,3,B221,keamanan siber,True,True,True,1,True,7+
+M159,5,4,B298,matematika komputasi,False,False,False,14,False,4-6
+M160,4,2,B111,jaringan komputer,True,False,False,2,False,4-6
+M161,5,3,B202,keamanan siber,False,False,False,6,False,4-6
+M162,6,4,B186,rekayasa perangkat lunak,True,True,True,7,False,4-6
+M163,3,3,B238,grafika multimedia,True,True,True,2,False,1-3
+M164,11,5,B107,jaringan komputer,True,True,False,11,False,7+
+M165,9,3,B081,jaringan komputer,False,False,False,5,False,7+
+M166,3,3,B023,kecerdasan buatan,True,True,True,2,False,1-3
+M167,7,3,B279,matematika komputasi,False,False,False,7,False,7+
+M168,5,4,B179,rekayasa perangkat lunak,True,True,True,1,False,4-6
+M169,10,4,B056,basis data,True,True,True,6,False,7+
+M170,3,2,B171,rekayasa perangkat lunak,True,True,True,50,True,1-3
+M171,11,4,B171,rekayasa perangkat lunak,True,True,True,50,True,7+
+M172,6,3,B094,jaringan komputer,True,True,False,15,False,4-6
+M173,4,3,B141,pemrograman web,False,False,True,5,False,4-6
+M174,5,3,B168,rekayasa perangkat lunak,True,True,True,8,False,4-6
+M175,3,2,B215,keamanan siber,False,False,True,6,False,1-3
+M176,11,5,B214,keamanan siber,True,True,True,59,True,7+
+M177,7,4,B150,pemrograman web,True,True,True,34,True,7+
+M178,3,2,B058,basis data,True,True,True,33,True,1-3
+M179,8,5,B202,keamanan siber,True,True,True,6,False,7+
+M180,6,3,B249,grafika multimedia,False,False,False,4,False,4-6
+M181,3,3,B165,rekayasa perangkat lunak,False,False,False,16,False,1-3
+M182,7,5,B276,matematika komputasi,True,False,False,5,False,7+
+M183,11,3,B214,keamanan siber,False,False,False,59,False,7+
+M184,8,2,B005,kecerdasan buatan,True,True,True,3,False,7+
+M185,6,3,B136,pemrograman web,True,True,True,2,False,4-6
+M186,5,4,B033,kecerdasan buatan,True,False,True,1,False,4-6
+M187,11,5,B075,basis data,True,True,True,0,False,7+
+M188,6,2,B031,kecerdasan buatan,True,True,True,11,False,4-6
+M189,7,4,B295,matematika komputasi,False,False,False,4,False,7+
+M190,8,5,B298,matematika komputasi,False,False,False,14,False,7+
+M191,11,2,B051,basis data,True,False,False,10,False,7+
+M192,11,6,B071,basis data,True,True,True,2,False,7+
+M193,6,4,B214,keamanan siber,False,False,False,59,False,4-6
+M194,4,2,B161,rekayasa perangkat lunak,True,True,True,3,False,4-6
+M195,9,5,B192,keamanan siber,True,True,True,14,False,7+
+M196,7,4,B121,pemrograman web,True,True,True,10,False,7+
+M197,9,4,B193,keamanan siber,False,False,False,6,False,7+
+M198,8,3,B069,basis data,True,True,True,1,False,7+
+M199,3,2,B264,grafika multimedia,True,False,False,2,False,1-3
+M200,3,2,B251,grafika multimedia,True,True,True,1,False,1-3

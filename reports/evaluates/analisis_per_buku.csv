@@ -1,0 +1,305 @@
+id_buku,topik,n_pinjam,n_direkomendasikan
+B001,kecerdasan buatan,2,3
+B002,kecerdasan buatan,1,2
+B003,kecerdasan buatan,0,1
+B004,kecerdasan buatan,2,1
+B005,kecerdasan buatan,3,2
+B006,kecerdasan buatan,4,2
+B007,kecerdasan buatan,3,0
+B008,kecerdasan buatan,2,3
+B009,kecerdasan buatan,1,2
+B010,kecerdasan buatan,18,8
+B011,kecerdasan buatan,40,18
+B012,kecerdasan buatan,3,5
+B013,kecerdasan buatan,4,11
+B014,kecerdasan buatan,1,0
+B015,kecerdasan buatan,2,0
+B016,kecerdasan buatan,4,1
+B017,kecerdasan buatan,1,1
+B018,kecerdasan buatan,21,9
+B019,kecerdasan buatan,1,9
+B020,kecerdasan buatan,1,2
+B021,kecerdasan buatan,0,0
+B022,kecerdasan buatan,4,2
+B023,kecerdasan buatan,2,1
+B024,kecerdasan buatan,0,0
+B025,kecerdasan buatan,1,0
+B026,kecerdasan buatan,15,1
+B027,kecerdasan buatan,1,3
+B028,kecerdasan buatan,1,0
+B029,kecerdasan buatan,2,0
+B030,kecerdasan buatan,1,0
+B031,kecerdasan buatan,11,3
+B032,kecerdasan buatan,3,0
+B033,kecerdasan buatan,1,0
+B034,kecerdasan buatan,2,1
+B035,kecerdasan buatan,2,6
+B036,kecerdasan buatan,3,6
+B037,kecerdasan buatan,1,0
+B038,kecerdasan buatan,9,5
+B039,basis data,0,0
+B040,basis data,4,1
+B041,basis data,5,5
+B042,basis data,2,4
+B043,basis data,2,0
+B044,basis data,0,3
+B045,basis data,2,1
+B046,basis data,1,0
+B047,basis data,1,2
+B048,basis data,3,1
+B049,basis data,3,2
+B050,basis data,3,0
+B051,basis data,10,3
+B052,basis data,0,0
+B053,basis data,8,10
+B054,basis data,1,5
+B055,basis data,2,1
+B056,basis data,6,4
+B057,basis data,4,3
+B058,basis data,33,8
+B059,basis data,2,0
+B060,basis data,2,0
+B061,basis data,15,0
+B062,basis data,2,1
+B063,basis data,1,0
+B064,basis data,3,1
+B065,basis data,4,2
+B066,basis data,2,0
+B067,basis data,3,10
+B068,basis data,1,0
+B069,basis data,1,0
+B070,basis data,4,2
+B071,basis data,2,2
+B072,basis data,0,4
+B073,basis data,3,0
+B074,basis data,2,5
+B075,basis data,0,1
+B076,basis data,2,0
+B077,jaringan komputer,7,2
+B078,jaringan komputer,1,0
+B079,jaringan komputer,1,1
+B080,jaringan komputer,3,0
+B081,jaringan komputer,5,0
+B082,jaringan komputer,3,2
+B083,jaringan komputer,14,1
+B084,jaringan komputer,3,3
+B085,jaringan komputer,3,1
+B086,jaringan komputer,1,0
+B087,jaringan komputer,9,4
+B088,jaringan komputer,2,0
+B089,jaringan komputer,6,0
+B090,jaringan komputer,0,1
+B091,jaringan komputer,1,0
+B092,jaringan komputer,1,3
+B093,jaringan komputer,2,3
+B094,jaringan komputer,15,12
+B095,jaringan komputer,3,4
+B096,jaringan komputer,0,2
+B097,jaringan komputer,2,5
+B098,jaringan komputer,6,0
+B099,jaringan komputer,3,1
+B100,jaringan komputer,21,2
+B101,jaringan komputer,1,2
+B102,jaringan komputer,1,5
+B103,jaringan komputer,1,0
+B104,jaringan komputer,4,2
+B105,jaringan komputer,2,4
+B106,jaringan komputer,2,0
+B107,jaringan komputer,11,9
+B108,jaringan komputer,5,9
+B109,jaringan komputer,1,1
+B110,jaringan komputer,0,2
+B111,jaringan komputer,2,2
+B112,jaringan komputer,3,3
+B113,jaringan komputer,2,8
+B114,jaringan komputer,7,0
+B115,pemrograman web,2,0
+B116,pemrograman web,2,0
+B117,pemrograman web,1,0
+B118,pemrograman web,8,0
+B119,pemrograman web,2,10
+B120,pemrograman web,3,5
+B121,pemrograman web,10,7
+B122,pemrograman web,1,0
+B123,pemrograman web,0,5
+B124,pemrograman web,1,1
+B125,pemrograman web,2,0
+B126,pemrograman web,0,0
+B127,pemrograman web,0,0
+B128,pemrograman web,6,3
+B129,pemrograman web,1,2
+B130,pemrograman web,6,15
+B131,pemrograman web,0,0
+B132,pemrograman web,1,1
+B133,pemrograman web,7,9
+B134,pemrograman web,0,0
+B135,pemrograman web,3,0
+B136,pemrograman web,2,0
+B137,pemrograman web,4,3
+B138,pemrograman web,0,0
+B139,pemrograman web,16,1
+B140,pemrograman web,2,3
+B141,pemrograman web,5,3
+B142,pemrograman web,1,10
+B143,pemrograman web,1,0
+B144,pemrograman web,0,11
+B145,pemrograman web,1,6
+B146,pemrograman web,2,0
+B147,pemrograman web,0,2
+B148,pemrograman web,80,57
+B149,pemrograman web,2,3
+B150,pemrograman web,34,20
+B151,pemrograman web,2,11
+B152,pemrograman web,1,0
+B153,rekayasa perangkat lunak,1,2
+B154,rekayasa perangkat lunak,3,2
+B155,rekayasa perangkat lunak,1,0
+B156,rekayasa perangkat lunak,3,0
+B157,rekayasa perangkat lunak,2,2
+B158,rekayasa perangkat lunak,4,5
+B159,rekayasa perangkat lunak,8,2
+B160,rekayasa perangkat lunak,0,0
+B161,rekayasa perangkat lunak,3,4
+B162,rekayasa perangkat lunak,1,1
+B163,rekayasa perangkat lunak,4,1
+B164,rekayasa perangkat lunak,6,5
+B165,rekayasa perangkat lunak,16,12
+B166,rekayasa perangkat lunak,3,0
+B167,rekayasa perangkat lunak,5,0
+B168,rekayasa perangkat lunak,8,2
+B169,rekayasa perangkat lunak,15,30
+B170,rekayasa perangkat lunak,8,22
+B171,rekayasa perangkat lunak,50,61
+B172,rekayasa perangkat lunak,11,1
+B173,rekayasa perangkat lunak,1,0
+B174,rekayasa perangkat lunak,9,0
+B175,rekayasa perangkat lunak,0,0
+B176,rekayasa perangkat lunak,2,2
+B177,rekayasa perangkat lunak,3,0
+B178,rekayasa perangkat lunak,2,1
+B179,rekayasa perangkat lunak,1,0
+B180,rekayasa perangkat lunak,2,8
+B181,rekayasa perangkat lunak,4,1
+B182,rekayasa perangkat lunak,1,3
+B183,rekayasa perangkat lunak,3,0
+B184,rekayasa perangkat lunak,0,6
+B185,rekayasa perangkat lunak,3,1
+B186,rekayasa perangkat lunak,7,7
+B187,rekayasa perangkat lunak,4,0
+B188,rekayasa perangkat lunak,6,8
+B189,rekayasa perangkat lunak,3,2
+B190,rekayasa perangkat lunak,44,35
+B191,keamanan siber,1,0
+B192,keamanan siber,14,6
+B193,keamanan siber,6,3
+B194,keamanan siber,6,1
+B195,keamanan siber,2,8
+B196,keamanan siber,0,2
+B197,keamanan siber,11,2
+B198,keamanan siber,6,0
+B199,keamanan siber,3,2
+B200,keamanan siber,8,2
+B201,keamanan siber,20,10
+B202,keamanan siber,6,1
+B203,keamanan siber,2,1
+B204,keamanan siber,0,6
+B205,keamanan siber,2,0
+B206,keamanan siber,9,1
+B207,keamanan siber,9,0
+B208,keamanan siber,0,0
+B209,keamanan siber,1,5
+B210,keamanan siber,1,8
+B211,keamanan siber,1,6
+B212,keamanan siber,1,0
+B213,keamanan siber,2,0
+B214,keamanan siber,59,58
+B215,keamanan siber,6,1
+B216,keamanan siber,1,12
+B217,keamanan siber,3,9
+B218,keamanan siber,5,0
+B219,keamanan siber,0,0
+B220,keamanan siber,1,2
+B221,keamanan siber,1,6
+B222,keamanan siber,1,5
+B223,keamanan siber,2,0
+B224,keamanan siber,2,1
+B225,keamanan siber,1,2
+B226,keamanan siber,2,1
+B227,keamanan siber,0,0
+B228,keamanan siber,1,1
+B229,grafika multimedia,1,1
+B230,grafika multimedia,0,0
+B231,grafika multimedia,2,1
+B232,grafika multimedia,3,3
+B233,grafika multimedia,1,0
+B234,grafika multimedia,13,8
+B235,grafika multimedia,0,1
+B236,grafika multimedia,3,2
+B237,grafika multimedia,2,0
+B238,grafika multimedia,2,0
+B239,grafika multimedia,3,8
+B240,grafika multimedia,2,1
+B241,grafika multimedia,1,0
+B242,grafika multimedia,2,2
+B243,grafika multimedia,0,1
+B244,grafika multimedia,4,3
+B245,grafika multimedia,5,2
+B246,grafika multimedia,1,0
+B247,grafika multimedia,2,1
+B248,grafika multimedia,0,0
+B249,grafika multimedia,4,0
+B250,grafika multimedia,5,1
+B251,grafika multimedia,1,0
+B252,grafika multimedia,2,1
+B253,grafika multimedia,2,2
+B254,grafika multimedia,3,0
+B255,grafika multimedia,5,1
+B256,grafika multimedia,3,1
+B257,grafika multimedia,2,3
+B258,grafika multimedia,10,2
+B259,grafika multimedia,0,1
+B260,grafika multimedia,2,2
+B261,grafika multimedia,4,7
+B262,grafika multimedia,3,1
+B263,grafika multimedia,2,0
+B264,grafika multimedia,2,1
+B265,grafika multimedia,1,3
+B266,grafika multimedia,0,1
+B267,matematika komputasi,3,0
+B268,matematika komputasi,1,0
+B269,matematika komputasi,3,6
+B270,matematika komputasi,1,0
+B271,matematika komputasi,4,4
+B272,matematika komputasi,0,2
+B273,matematika komputasi,3,0
+B274,matematika komputasi,2,0
+B275,matematika komputasi,1,3
+B276,matematika komputasi,5,0
+B277,matematika komputasi,1,4
+B278,matematika komputasi,4,3
+B279,matematika komputasi,7,0
+B280,matematika komputasi,2,0
+B281,matematika komputasi,8,4
+B282,matematika komputasi,1,1
+B283,matematika komputasi,3,1
+B284,matematika komputasi,0,0
+B285,matematika komputasi,1,1
+B286,matematika komputasi,6,20
+B287,matematika komputasi,1,0
+B288,matematika komputasi,4,1
+B289,matematika komputasi,3,5
+B290,matematika komputasi,0,2
+B291,matematika komputasi,15,0
+B292,matematika komputasi,1,3
+B293,matematika komputasi,14,4
+B294,matematika komputasi,1,2
+B295,matematika komputasi,4,0
+B296,matematika komputasi,6,2
+B297,matematika komputasi,4,0
+B298,matematika komputasi,14,5
+B299,matematika komputasi,2,3
+B300,matematika komputasi,6,1
+B301,matematika komputasi,2,2
+B302,matematika komputasi,4,1
+B303,matematika komputasi,3,0
+B304,matematika komputasi,2,0

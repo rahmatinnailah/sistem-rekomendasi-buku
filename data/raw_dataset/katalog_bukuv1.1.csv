@@ -1,0 +1,121 @@
+id_buku,topik,judul,deskripsi
+B001,kecerdasan buatan,Kecerdasan Buatan Praktis Jilid 1,Buku Kecerdasan Buatan Praktis Jilid 1 membahas konsep dan penerapan kecerdasan buatan. Materi yang dibahas mencakup klasifikasi jaringan machine.
+B002,kecerdasan buatan,Kecerdasan Buatan Dasar Jilid 2,Buku Kecerdasan Buatan Dasar Jilid 2 membahas konsep dan penerapan kecerdasan buatan. Materi yang dibahas mencakup learning prediksi jaringan.
+B003,kecerdasan buatan,Kecerdasan Buatan Pengantar Jilid 3,Buku Kecerdasan Buatan Pengantar Jilid 3 membahas konsep dan penerapan kecerdasan buatan. Materi yang dibahas mencakup klasifikasi machine jaringan.
+B004,kecerdasan buatan,Kecerdasan Buatan Dasar Jilid 4,Buku Kecerdasan Buatan Dasar Jilid 4 membahas konsep dan penerapan kecerdasan buatan. Materi yang dibahas mencakup machine learning klasifikasi.
+B005,kecerdasan buatan,Kecerdasan Buatan Terapan Jilid 5,Buku Kecerdasan Buatan Terapan Jilid 5 membahas konsep dan penerapan kecerdasan buatan. Materi yang dibahas mencakup jaringan learning prediksi.
+B006,kecerdasan buatan,Kecerdasan Buatan Praktis Jilid 6,Buku Kecerdasan Buatan Praktis Jilid 6 membahas konsep dan penerapan kecerdasan buatan. Materi yang dibahas mencakup syaraf machine klasifikasi.
+B007,kecerdasan buatan,Kecerdasan Buatan Praktis Jilid 7,Buku Kecerdasan Buatan Praktis Jilid 7 membahas konsep dan penerapan kecerdasan buatan. Materi yang dibahas mencakup prediksi syaraf jaringan.
+B008,kecerdasan buatan,Kecerdasan Buatan Pengantar Jilid 8,Buku Kecerdasan Buatan Pengantar Jilid 8 membahas konsep dan penerapan kecerdasan buatan. Materi yang dibahas mencakup learning syaraf jaringan.
+B009,kecerdasan buatan,Kecerdasan Buatan Dasar Jilid 9,Buku Kecerdasan Buatan Dasar Jilid 9 membahas konsep dan penerapan kecerdasan buatan. Materi yang dibahas mencakup syaraf learning machine.
+B010,kecerdasan buatan,Kecerdasan Buatan Pengantar Jilid 10,Buku Kecerdasan Buatan Pengantar Jilid 10 membahas konsep dan penerapan kecerdasan buatan. Materi yang dibahas mencakup klasifikasi jaringan prediksi.
+B011,kecerdasan buatan,Kecerdasan Buatan Praktis Jilid 11,Buku Kecerdasan Buatan Praktis Jilid 11 membahas konsep dan penerapan kecerdasan buatan. Materi yang dibahas mencakup klasifikasi prediksi syaraf.
+B012,kecerdasan buatan,Kecerdasan Buatan Dasar Jilid 12,Buku Kecerdasan Buatan Dasar Jilid 12 membahas konsep dan penerapan kecerdasan buatan. Materi yang dibahas mencakup prediksi jaringan learning.
+B013,kecerdasan buatan,Kecerdasan Buatan Pengantar Jilid 13,Buku Kecerdasan Buatan Pengantar Jilid 13 membahas konsep dan penerapan kecerdasan buatan. Materi yang dibahas mencakup klasifikasi machine learning.
+B014,kecerdasan buatan,Kecerdasan Buatan Lanjut Jilid 14,Buku Kecerdasan Buatan Lanjut Jilid 14 membahas konsep dan penerapan kecerdasan buatan. Materi yang dibahas mencakup prediksi learning syaraf.
+B015,kecerdasan buatan,Kecerdasan Buatan Lanjut Jilid 15,Buku Kecerdasan Buatan Lanjut Jilid 15 membahas konsep dan penerapan kecerdasan buatan. Materi yang dibahas mencakup learning machine syaraf.
+B016,basis data,Basis Data Dasar Jilid 1,Buku Basis Data Dasar Jilid 1 membahas pengelolaan dan pengolahan basis data. Materi yang dibahas mencakup query relasional indeks.
+B017,basis data,Basis Data Pengantar Jilid 2,Buku Basis Data Pengantar Jilid 2 membahas pengelolaan dan pengolahan basis data. Materi yang dibahas mencakup normalisasi sql relasional.
+B018,basis data,Basis Data Terapan Jilid 3,Buku Basis Data Terapan Jilid 3 membahas pengelolaan dan pengolahan basis data. Materi yang dibahas mencakup normalisasi query indeks.
+B019,basis data,Basis Data Praktis Jilid 4,Buku Basis Data Praktis Jilid 4 membahas pengelolaan dan pengolahan basis data. Materi yang dibahas mencakup relasional query transaksi.
+B020,basis data,Basis Data Lanjut Jilid 5,Buku Basis Data Lanjut Jilid 5 membahas pengelolaan dan pengolahan basis data. Materi yang dibahas mencakup relasional query transaksi.
+B021,basis data,Basis Data Dasar Jilid 6,Buku Basis Data Dasar Jilid 6 membahas pengelolaan dan pengolahan basis data. Materi yang dibahas mencakup normalisasi transaksi indeks.
+B022,basis data,Basis Data Lanjut Jilid 7,Buku Basis Data Lanjut Jilid 7 membahas pengelolaan dan pengolahan basis data. Materi yang dibahas mencakup normalisasi transaksi relasional.
+B023,basis data,Basis Data Lanjut Jilid 8,Buku Basis Data Lanjut Jilid 8 membahas pengelolaan dan pengolahan basis data. Materi yang dibahas mencakup transaksi normalisasi indeks.
+B024,basis data,Basis Data Lanjut Jilid 9,Buku Basis Data Lanjut Jilid 9 membahas pengelolaan dan pengolahan basis data. Materi yang dibahas mencakup relasional sql indeks.
+B025,basis data,Basis Data Lanjut Jilid 10,Buku Basis Data Lanjut Jilid 10 membahas pengelolaan dan pengolahan basis data. Materi yang dibahas mencakup relasional normalisasi sql.
+B026,basis data,Basis Data Lanjut Jilid 11,Buku Basis Data Lanjut Jilid 11 membahas pengelolaan dan pengolahan basis data. Materi yang dibahas mencakup sql indeks transaksi.
+B027,basis data,Basis Data Lanjut Jilid 12,Buku Basis Data Lanjut Jilid 12 membahas pengelolaan dan pengolahan basis data. Materi yang dibahas mencakup indeks sql relasional.
+B028,basis data,Basis Data Praktis Jilid 13,Buku Basis Data Praktis Jilid 13 membahas pengelolaan dan pengolahan basis data. Materi yang dibahas mencakup transaksi relasional indeks.
+B029,basis data,Basis Data Dasar Jilid 14,Buku Basis Data Dasar Jilid 14 membahas pengelolaan dan pengolahan basis data. Materi yang dibahas mencakup query indeks normalisasi.
+B030,basis data,Basis Data Praktis Jilid 15,Buku Basis Data Praktis Jilid 15 membahas pengelolaan dan pengolahan basis data. Materi yang dibahas mencakup sql query relasional.
+B031,jaringan komputer,Jaringan Komputer Terapan Jilid 1,Buku Jaringan Komputer Terapan Jilid 1 membahas konsep dan komunikasi jaringan komputer. Materi yang dibahas mencakup tcp routing jaringan.
+B032,jaringan komputer,Jaringan Komputer Pengantar Jilid 2,Buku Jaringan Komputer Pengantar Jilid 2 membahas konsep dan komunikasi jaringan komputer. Materi yang dibahas mencakup ip tcp jaringan.
+B033,jaringan komputer,Jaringan Komputer Praktis Jilid 3,Buku Jaringan Komputer Praktis Jilid 3 membahas konsep dan komunikasi jaringan komputer. Materi yang dibahas mencakup protokol keamanan switching.
+B034,jaringan komputer,Jaringan Komputer Terapan Jilid 4,Buku Jaringan Komputer Terapan Jilid 4 membahas konsep dan komunikasi jaringan komputer. Materi yang dibahas mencakup tcp protokol jaringan.
+B035,jaringan komputer,Jaringan Komputer Dasar Jilid 5,Buku Jaringan Komputer Dasar Jilid 5 membahas konsep dan komunikasi jaringan komputer. Materi yang dibahas mencakup ip jaringan protokol.
+B036,jaringan komputer,Jaringan Komputer Pengantar Jilid 6,Buku Jaringan Komputer Pengantar Jilid 6 membahas konsep dan komunikasi jaringan komputer. Materi yang dibahas mencakup ip routing keamanan.
+B037,jaringan komputer,Jaringan Komputer Praktis Jilid 7,Buku Jaringan Komputer Praktis Jilid 7 membahas konsep dan komunikasi jaringan komputer. Materi yang dibahas mencakup keamanan jaringan switching.
+B038,jaringan komputer,Jaringan Komputer Pengantar Jilid 8,Buku Jaringan Komputer Pengantar Jilid 8 membahas konsep dan komunikasi jaringan komputer. Materi yang dibahas mencakup keamanan protokol tcp.
+B039,jaringan komputer,Jaringan Komputer Terapan Jilid 9,Buku Jaringan Komputer Terapan Jilid 9 membahas konsep dan komunikasi jaringan komputer. Materi yang dibahas mencakup ip routing tcp.
+B040,jaringan komputer,Jaringan Komputer Lanjut Jilid 10,Buku Jaringan Komputer Lanjut Jilid 10 membahas konsep dan komunikasi jaringan komputer. Materi yang dibahas mencakup jaringan protokol ip.
+B041,jaringan komputer,Jaringan Komputer Lanjut Jilid 11,Buku Jaringan Komputer Lanjut Jilid 11 membahas konsep dan komunikasi jaringan komputer. Materi yang dibahas mencakup jaringan tcp keamanan.
+B042,jaringan komputer,Jaringan Komputer Lanjut Jilid 12,Buku Jaringan Komputer Lanjut Jilid 12 membahas konsep dan komunikasi jaringan komputer. Materi yang dibahas mencakup ip jaringan keamanan.
+B043,jaringan komputer,Jaringan Komputer Lanjut Jilid 13,Buku Jaringan Komputer Lanjut Jilid 13 membahas konsep dan komunikasi jaringan komputer. Materi yang dibahas mencakup ip routing tcp.
+B044,jaringan komputer,Jaringan Komputer Pengantar Jilid 14,Buku Jaringan Komputer Pengantar Jilid 14 membahas konsep dan komunikasi jaringan komputer. Materi yang dibahas mencakup keamanan protokol ip.
+B045,jaringan komputer,Jaringan Komputer Pengantar Jilid 15,Buku Jaringan Komputer Pengantar Jilid 15 membahas konsep dan komunikasi jaringan komputer. Materi yang dibahas mencakup keamanan routing tcp.
+B046,pemrograman web,Pemrograman Web Terapan Jilid 1,Buku Pemrograman Web Terapan Jilid 1 membahas pengembangan aplikasi berbasis web. Materi yang dibahas mencakup api framework css.
+B047,pemrograman web,Pemrograman Web Praktis Jilid 2,Buku Pemrograman Web Praktis Jilid 2 membahas pengembangan aplikasi berbasis web. Materi yang dibahas mencakup framework javascript css.
+B048,pemrograman web,Pemrograman Web Terapan Jilid 3,Buku Pemrograman Web Terapan Jilid 3 membahas pengembangan aplikasi berbasis web. Materi yang dibahas mencakup framework css html.
+B049,pemrograman web,Pemrograman Web Dasar Jilid 4,Buku Pemrograman Web Dasar Jilid 4 membahas pengembangan aplikasi berbasis web. Materi yang dibahas mencakup backend css api.
+B050,pemrograman web,Pemrograman Web Terapan Jilid 5,Buku Pemrograman Web Terapan Jilid 5 membahas pengembangan aplikasi berbasis web. Materi yang dibahas mencakup javascript backend html.
+B051,pemrograman web,Pemrograman Web Praktis Jilid 6,Buku Pemrograman Web Praktis Jilid 6 membahas pengembangan aplikasi berbasis web. Materi yang dibahas mencakup html javascript api.
+B052,pemrograman web,Pemrograman Web Pengantar Jilid 7,Buku Pemrograman Web Pengantar Jilid 7 membahas pengembangan aplikasi berbasis web. Materi yang dibahas mencakup javascript framework css.
+B053,pemrograman web,Pemrograman Web Praktis Jilid 8,Buku Pemrograman Web Praktis Jilid 8 membahas pengembangan aplikasi berbasis web. Materi yang dibahas mencakup api html backend.
+B054,pemrograman web,Pemrograman Web Praktis Jilid 9,Buku Pemrograman Web Praktis Jilid 9 membahas pengembangan aplikasi berbasis web. Materi yang dibahas mencakup api backend html.
+B055,pemrograman web,Pemrograman Web Lanjut Jilid 10,Buku Pemrograman Web Lanjut Jilid 10 membahas pengembangan aplikasi berbasis web. Materi yang dibahas mencakup api css javascript.
+B056,pemrograman web,Pemrograman Web Praktis Jilid 11,Buku Pemrograman Web Praktis Jilid 11 membahas pengembangan aplikasi berbasis web. Materi yang dibahas mencakup javascript api backend.
+B057,pemrograman web,Pemrograman Web Praktis Jilid 12,Buku Pemrograman Web Praktis Jilid 12 membahas pengembangan aplikasi berbasis web. Materi yang dibahas mencakup framework api javascript.
+B058,pemrograman web,Pemrograman Web Terapan Jilid 13,Buku Pemrograman Web Terapan Jilid 13 membahas pengembangan aplikasi berbasis web. Materi yang dibahas mencakup framework backend css.
+B059,pemrograman web,Pemrograman Web Dasar Jilid 14,Buku Pemrograman Web Dasar Jilid 14 membahas pengembangan aplikasi berbasis web. Materi yang dibahas mencakup framework javascript backend.
+B060,pemrograman web,Pemrograman Web Pengantar Jilid 15,Buku Pemrograman Web Pengantar Jilid 15 membahas pengembangan aplikasi berbasis web. Materi yang dibahas mencakup javascript api framework.
+B061,rekayasa perangkat lunak,Rekayasa Perangkat Lunak Terapan Jilid 1,Buku Rekayasa Perangkat Lunak Terapan Jilid 1 membahas perancangan dan pengembangan perangkat lunak. Materi yang dibahas mencakup kebutuhan proyek pengujian.
+B062,rekayasa perangkat lunak,Rekayasa Perangkat Lunak Dasar Jilid 2,Buku Rekayasa Perangkat Lunak Dasar Jilid 2 membahas perancangan dan pengembangan perangkat lunak. Materi yang dibahas mencakup kebutuhan desain uml.
+B063,rekayasa perangkat lunak,Rekayasa Perangkat Lunak Lanjut Jilid 3,Buku Rekayasa Perangkat Lunak Lanjut Jilid 3 membahas perancangan dan pengembangan perangkat lunak. Materi yang dibahas mencakup uml agile kebutuhan.
+B064,rekayasa perangkat lunak,Rekayasa Perangkat Lunak Praktis Jilid 4,Buku Rekayasa Perangkat Lunak Praktis Jilid 4 membahas perancangan dan pengembangan perangkat lunak. Materi yang dibahas mencakup kebutuhan desain uml.
+B065,rekayasa perangkat lunak,Rekayasa Perangkat Lunak Terapan Jilid 5,Buku Rekayasa Perangkat Lunak Terapan Jilid 5 membahas perancangan dan pengembangan perangkat lunak. Materi yang dibahas mencakup uml kebutuhan desain.
+B066,rekayasa perangkat lunak,Rekayasa Perangkat Lunak Dasar Jilid 6,Buku Rekayasa Perangkat Lunak Dasar Jilid 6 membahas perancangan dan pengembangan perangkat lunak. Materi yang dibahas mencakup agile desain proyek.
+B067,rekayasa perangkat lunak,Rekayasa Perangkat Lunak Pengantar Jilid 7,Buku Rekayasa Perangkat Lunak Pengantar Jilid 7 membahas perancangan dan pengembangan perangkat lunak. Materi yang dibahas mencakup proyek kebutuhan desain.
+B068,rekayasa perangkat lunak,Rekayasa Perangkat Lunak Pengantar Jilid 8,Buku Rekayasa Perangkat Lunak Pengantar Jilid 8 membahas perancangan dan pengembangan perangkat lunak. Materi yang dibahas mencakup uml proyek agile.
+B069,rekayasa perangkat lunak,Rekayasa Perangkat Lunak Dasar Jilid 9,Buku Rekayasa Perangkat Lunak Dasar Jilid 9 membahas perancangan dan pengembangan perangkat lunak. Materi yang dibahas mencakup kebutuhan pengujian uml.
+B070,rekayasa perangkat lunak,Rekayasa Perangkat Lunak Terapan Jilid 10,Buku Rekayasa Perangkat Lunak Terapan Jilid 10 membahas perancangan dan pengembangan perangkat lunak. Materi yang dibahas mencakup proyek uml agile.
+B071,rekayasa perangkat lunak,Rekayasa Perangkat Lunak Lanjut Jilid 11,Buku Rekayasa Perangkat Lunak Lanjut Jilid 11 membahas perancangan dan pengembangan perangkat lunak. Materi yang dibahas mencakup agile proyek desain.
+B072,rekayasa perangkat lunak,Rekayasa Perangkat Lunak Terapan Jilid 12,Buku Rekayasa Perangkat Lunak Terapan Jilid 12 membahas perancangan dan pengembangan perangkat lunak. Materi yang dibahas mencakup uml agile pengujian.
+B073,rekayasa perangkat lunak,Rekayasa Perangkat Lunak Dasar Jilid 13,Buku Rekayasa Perangkat Lunak Dasar Jilid 13 membahas perancangan dan pengembangan perangkat lunak. Materi yang dibahas mencakup desain uml kebutuhan.
+B074,rekayasa perangkat lunak,Rekayasa Perangkat Lunak Pengantar Jilid 14,Buku Rekayasa Perangkat Lunak Pengantar Jilid 14 membahas perancangan dan pengembangan perangkat lunak. Materi yang dibahas mencakup pengujian desain agile.
+B075,rekayasa perangkat lunak,Rekayasa Perangkat Lunak Praktis Jilid 15,Buku Rekayasa Perangkat Lunak Praktis Jilid 15 membahas perancangan dan pengembangan perangkat lunak. Materi yang dibahas mencakup desain pengujian proyek.
+B076,keamanan siber,Keamanan Siber Dasar Jilid 1,Buku Keamanan Siber Dasar Jilid 1 membahas konsep dan penerapan keamanan sistem digital. Materi yang dibahas mencakup audit serangan keamanan.
+B077,keamanan siber,Keamanan Siber Dasar Jilid 2,Buku Keamanan Siber Dasar Jilid 2 membahas konsep dan penerapan keamanan sistem digital. Materi yang dibahas mencakup kriptografi enkripsi audit.
+B078,keamanan siber,Keamanan Siber Dasar Jilid 3,Buku Keamanan Siber Dasar Jilid 3 membahas konsep dan penerapan keamanan sistem digital. Materi yang dibahas mencakup keamanan audit serangan.
+B079,keamanan siber,Keamanan Siber Praktis Jilid 4,Buku Keamanan Siber Praktis Jilid 4 membahas konsep dan penerapan keamanan sistem digital. Materi yang dibahas mencakup serangan malware enkripsi.
+B080,keamanan siber,Keamanan Siber Pengantar Jilid 5,Buku Keamanan Siber Pengantar Jilid 5 membahas konsep dan penerapan keamanan sistem digital. Materi yang dibahas mencakup serangan malware enkripsi.
+B081,keamanan siber,Keamanan Siber Dasar Jilid 6,Buku Keamanan Siber Dasar Jilid 6 membahas konsep dan penerapan keamanan sistem digital. Materi yang dibahas mencakup serangan audit enkripsi.
+B082,keamanan siber,Keamanan Siber Praktis Jilid 7,Buku Keamanan Siber Praktis Jilid 7 membahas konsep dan penerapan keamanan sistem digital. Materi yang dibahas mencakup keamanan audit kriptografi.
+B083,keamanan siber,Keamanan Siber Pengantar Jilid 8,Buku Keamanan Siber Pengantar Jilid 8 membahas konsep dan penerapan keamanan sistem digital. Materi yang dibahas mencakup audit keamanan kriptografi.
+B084,keamanan siber,Keamanan Siber Dasar Jilid 9,Buku Keamanan Siber Dasar Jilid 9 membahas konsep dan penerapan keamanan sistem digital. Materi yang dibahas mencakup audit enkripsi keamanan.
+B085,keamanan siber,Keamanan Siber Terapan Jilid 10,Buku Keamanan Siber Terapan Jilid 10 membahas konsep dan penerapan keamanan sistem digital. Materi yang dibahas mencakup kriptografi audit malware.
+B086,keamanan siber,Keamanan Siber Praktis Jilid 11,Buku Keamanan Siber Praktis Jilid 11 membahas konsep dan penerapan keamanan sistem digital. Materi yang dibahas mencakup serangan audit kriptografi.
+B087,keamanan siber,Keamanan Siber Lanjut Jilid 12,Buku Keamanan Siber Lanjut Jilid 12 membahas konsep dan penerapan keamanan sistem digital. Materi yang dibahas mencakup keamanan malware kriptografi.
+B088,keamanan siber,Keamanan Siber Dasar Jilid 13,Buku Keamanan Siber Dasar Jilid 13 membahas konsep dan penerapan keamanan sistem digital. Materi yang dibahas mencakup serangan audit enkripsi.
+B089,keamanan siber,Keamanan Siber Lanjut Jilid 14,Buku Keamanan Siber Lanjut Jilid 14 membahas konsep dan penerapan keamanan sistem digital. Materi yang dibahas mencakup audit kriptografi malware.
+B090,keamanan siber,Keamanan Siber Praktis Jilid 15,Buku Keamanan Siber Praktis Jilid 15 membahas konsep dan penerapan keamanan sistem digital. Materi yang dibahas mencakup enkripsi kriptografi audit.
+B091,grafika multimedia,Grafika Multimedia Terapan Jilid 1,Buku Grafika Multimedia Terapan Jilid 1 membahas pengolahan grafika dan media digital. Materi yang dibahas mencakup video citra desain.
+B092,grafika multimedia,Grafika Multimedia Lanjut Jilid 2,Buku Grafika Multimedia Lanjut Jilid 2 membahas pengolahan grafika dan media digital. Materi yang dibahas mencakup video visual rendering.
+B093,grafika multimedia,Grafika Multimedia Dasar Jilid 3,Buku Grafika Multimedia Dasar Jilid 3 membahas pengolahan grafika dan media digital. Materi yang dibahas mencakup animasi rendering desain.
+B094,grafika multimedia,Grafika Multimedia Praktis Jilid 4,Buku Grafika Multimedia Praktis Jilid 4 membahas pengolahan grafika dan media digital. Materi yang dibahas mencakup citra animasi video.
+B095,grafika multimedia,Grafika Multimedia Lanjut Jilid 5,Buku Grafika Multimedia Lanjut Jilid 5 membahas pengolahan grafika dan media digital. Materi yang dibahas mencakup desain animasi citra.
+B096,grafika multimedia,Grafika Multimedia Terapan Jilid 6,Buku Grafika Multimedia Terapan Jilid 6 membahas pengolahan grafika dan media digital. Materi yang dibahas mencakup rendering visual desain.
+B097,grafika multimedia,Grafika Multimedia Dasar Jilid 7,Buku Grafika Multimedia Dasar Jilid 7 membahas pengolahan grafika dan media digital. Materi yang dibahas mencakup desain video citra.
+B098,grafika multimedia,Grafika Multimedia Dasar Jilid 8,Buku Grafika Multimedia Dasar Jilid 8 membahas pengolahan grafika dan media digital. Materi yang dibahas mencakup citra animasi visual.
+B099,grafika multimedia,Grafika Multimedia Terapan Jilid 9,Buku Grafika Multimedia Terapan Jilid 9 membahas pengolahan grafika dan media digital. Materi yang dibahas mencakup video citra animasi.
+B100,grafika multimedia,Grafika Multimedia Pengantar Jilid 10,Buku Grafika Multimedia Pengantar Jilid 10 membahas pengolahan grafika dan media digital. Materi yang dibahas mencakup desain animasi citra.
+B101,grafika multimedia,Grafika Multimedia Dasar Jilid 11,Buku Grafika Multimedia Dasar Jilid 11 membahas pengolahan grafika dan media digital. Materi yang dibahas mencakup desain video rendering.
+B102,grafika multimedia,Grafika Multimedia Pengantar Jilid 12,Buku Grafika Multimedia Pengantar Jilid 12 membahas pengolahan grafika dan media digital. Materi yang dibahas mencakup visual desain citra.
+B103,grafika multimedia,Grafika Multimedia Dasar Jilid 13,Buku Grafika Multimedia Dasar Jilid 13 membahas pengolahan grafika dan media digital. Materi yang dibahas mencakup rendering citra desain.
+B104,grafika multimedia,Grafika Multimedia Pengantar Jilid 14,Buku Grafika Multimedia Pengantar Jilid 14 membahas pengolahan grafika dan media digital. Materi yang dibahas mencakup visual desain animasi.
+B105,grafika multimedia,Grafika Multimedia Terapan Jilid 15,Buku Grafika Multimedia Terapan Jilid 15 membahas pengolahan grafika dan media digital. Materi yang dibahas mencakup citra rendering video.
+B106,matematika komputasi,Matematika Komputasi Dasar Jilid 1,Buku Matematika Komputasi Dasar Jilid 1 membahas penerapan matematika dalam komputasi. Materi yang dibahas mencakup aljabar statistika probabilitas.
+B107,matematika komputasi,Matematika Komputasi Dasar Jilid 2,Buku Matematika Komputasi Dasar Jilid 2 membahas penerapan matematika dalam komputasi. Materi yang dibahas mencakup aljabar probabilitas kalkulus.
+B108,matematika komputasi,Matematika Komputasi Praktis Jilid 3,Buku Matematika Komputasi Praktis Jilid 3 membahas penerapan matematika dalam komputasi. Materi yang dibahas mencakup aljabar linear kalkulus.
+B109,matematika komputasi,Matematika Komputasi Lanjut Jilid 4,Buku Matematika Komputasi Lanjut Jilid 4 membahas penerapan matematika dalam komputasi. Materi yang dibahas mencakup numerik linear probabilitas.
+B110,matematika komputasi,Matematika Komputasi Pengantar Jilid 5,Buku Matematika Komputasi Pengantar Jilid 5 membahas penerapan matematika dalam komputasi. Materi yang dibahas mencakup probabilitas linear kalkulus.
+B111,matematika komputasi,Matematika Komputasi Praktis Jilid 6,Buku Matematika Komputasi Praktis Jilid 6 membahas penerapan matematika dalam komputasi. Materi yang dibahas mencakup linear kalkulus probabilitas.
+B112,matematika komputasi,Matematika Komputasi Dasar Jilid 7,Buku Matematika Komputasi Dasar Jilid 7 membahas penerapan matematika dalam komputasi. Materi yang dibahas mencakup probabilitas numerik statistika.
+B113,matematika komputasi,Matematika Komputasi Praktis Jilid 8,Buku Matematika Komputasi Praktis Jilid 8 membahas penerapan matematika dalam komputasi. Materi yang dibahas mencakup linear numerik statistika.
+B114,matematika komputasi,Matematika Komputasi Terapan Jilid 9,Buku Matematika Komputasi Terapan Jilid 9 membahas penerapan matematika dalam komputasi. Materi yang dibahas mencakup aljabar kalkulus statistika.
+B115,matematika komputasi,Matematika Komputasi Lanjut Jilid 10,Buku Matematika Komputasi Lanjut Jilid 10 membahas penerapan matematika dalam komputasi. Materi yang dibahas mencakup linear numerik aljabar.
+B116,matematika komputasi,Matematika Komputasi Lanjut Jilid 11,Buku Matematika Komputasi Lanjut Jilid 11 membahas penerapan matematika dalam komputasi. Materi yang dibahas mencakup linear kalkulus numerik.
+B117,matematika komputasi,Matematika Komputasi Praktis Jilid 12,Buku Matematika Komputasi Praktis Jilid 12 membahas penerapan matematika dalam komputasi. Materi yang dibahas mencakup numerik probabilitas aljabar.
+B118,matematika komputasi,Matematika Komputasi Praktis Jilid 13,Buku Matematika Komputasi Praktis Jilid 13 membahas penerapan matematika dalam komputasi. Materi yang dibahas mencakup aljabar statistika linear.
+B119,matematika komputasi,Matematika Komputasi Pengantar Jilid 14,Buku Matematika Komputasi Pengantar Jilid 14 membahas penerapan matematika dalam komputasi. Materi yang dibahas mencakup statistika linear numerik.
+B120,matematika komputasi,Matematika Komputasi Dasar Jilid 15,Buku Matematika Komputasi Dasar Jilid 15 membahas penerapan matematika dalam komputasi. Materi yang dibahas mencakup aljabar probabilitas numerik.

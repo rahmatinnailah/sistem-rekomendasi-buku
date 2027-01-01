@@ -1,0 +1,49 @@
+LAPORAN EKSPLORASI DAN CLEANING DATASET
+=============================================
+
+1. RINGKASAN DATA
+Jumlah buku: 120
+Jumlah topik: 8
+Jumlah transaksi: 295
+Jumlah mahasiswa: 40
+
+2. DISTRIBUSI JUMLAH BUKU PER TOPIK
+kecerdasan buatan: 15 buku
+basis data: 15 buku
+jaringan komputer: 15 buku
+pemrograman web: 15 buku
+rekayasa perangkat lunak: 15 buku
+keamanan siber: 15 buku
+grafika multimedia: 15 buku
+matematika komputasi: 15 buku
+
+3. DISTRIBUSI PEMINJAMAN BERDASARKAN TOPIK BUKU
+matematika komputasi: 43 transaksi
+pemrograman web: 40 transaksi
+rekayasa perangkat lunak: 38 transaksi
+jaringan komputer: 37 transaksi
+grafika multimedia: 37 transaksi
+keamanan siber: 34 transaksi
+basis data: 33 transaksi
+kecerdasan buatan: 33 transaksi
+
+4. DISTRIBUSI TOPIK FAVORIT MAHASISWA
+pemrograman web: 13 pilihan
+jaringan komputer: 11 pilihan
+matematika komputasi: 11 pilihan
+kecerdasan buatan: 11 pilihan
+rekayasa perangkat lunak: 9 pilihan
+grafika multimedia: 9 pilihan
+keamanan siber: 8 pilihan
+basis data: 8 pilihan
+
+5. HASIL PEMERIKSAAN KUALITAS DATA
+Data kosong katalog: 0
+Data kosong riwayat: 0
+ID buku duplikat: 0
+Transaksi duplikat: 0
+ID buku tidak ditemukan di katalog: 0
+
+6. CATATAN HASIL
+Pemeriksaan tidak menemukan data kosong, duplikasi, atau ketidaksesuaian ID buku.
+Dataset bersih disimpan dalam dua file CSV terpisah. Data awal tetap dipertahankan.

@@ -1,0 +1,7 @@
+Skenario,Model,HitRate@5,Precision@5,Topik/5,Coverage
+Cold 0 buku,Populer,0.22,0.257,4.0,0.01644736842105263
+Cold 0 buku,Hybrid,0.22,0.257,4.0,0.01644736842105263
+Cold 0 buku,Hybrid+rerank,0.22,0.257,4.0,0.01644736842105263
+Cold 1 buku,Populer,0.205,0.24200000000000002,3.96,0.023026315789473683
+Cold 1 buku,Hybrid,0.06,0.688,1.22,0.75
+Cold 1 buku,Hybrid+rerank,0.06,0.503,2.295,0.7203947368421053

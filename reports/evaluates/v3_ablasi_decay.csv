@@ -1,0 +1,5 @@
+Varian,Hit_decay_1.0,Hit_decay_0.8,Selisih,Seed_naik
+Penuh (drift + kelanjutan),0.40800000000000003,0.484,0.076,5
+Tanpa drift,0.3768,0.4184,0.04159999999999999,5
+Tanpa kelanjutan,0.312,0.2824,-0.029600000000000005,0
+Tanpa keduanya,0.3264,0.29680000000000006,-0.029599999999999994,0

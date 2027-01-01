@@ -1,0 +1,26 @@
+RINGKASAN PEMERIKSAAN KUALITAS DATA
+
+Jumlah buku sebelum dibersihkan: 120
+Jumlah buku setelah dibersihkan: 120
+Jumlah topik buku: 8
+Jumlah transaksi sebelum dibersihkan: 295
+Jumlah transaksi setelah dibersihkan: 255
+Jumlah mahasiswa: 40
+
+DISTRIBUSI PEMINJAMAN BERDASARKAN TOPIK BUKU
+                   topik  jumlah_peminjaman
+    matematika komputasi                 38
+         pemrograman web                 34
+      grafika multimedia                 33
+rekayasa perangkat lunak                 33
+       jaringan komputer                 30
+       kecerdasan buatan                 30
+              basis data                 29
+          keamanan siber                 28
+
+PEMERIKSAAN DATA
+Data kosong katalog: 0
+Data kosong riwayat: 0
+ID buku duplikat: 0
+Transaksi duplikat: 0
+ID buku tidak ditemukan: 0

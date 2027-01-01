@@ -1,0 +1,7 @@
+Model,HitRate,Std,Precision,Topik,Coverage
+Populer,0.048,0.017,0.196,4.056,0.038
+TF-IDF unigram,0.44,0.029,0.845,2.382,0.919
+TF-IDF n-gram,0.475,0.037,0.862,2.432,0.918
+Hybrid n-gram,0.404,0.03,0.714,3.07,0.698
+Hybrid+rerank n-gram,0.408,0.029,0.701,3.151,0.694
+Hybrid+rerank+decay 0.8,0.484,0.035,0.684,3.085,0.753

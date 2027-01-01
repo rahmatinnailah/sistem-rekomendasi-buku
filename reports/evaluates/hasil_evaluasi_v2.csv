@@ -1,0 +1,5 @@
+Model,HitRate@5,Precision@5 topik,Topik unik/5,Coverage
+Populer (fixed),0.155,0.142,4.0,0.036
+TF-IDF unigram,0.035,0.874,1.48,0.73
+"TF-IDF n-gram(1,2)",0.06,0.865,1.57,0.73
+TF-IDF judul x2,0.04,0.806,1.94,0.743

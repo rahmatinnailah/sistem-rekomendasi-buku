@@ -1,0 +1,9 @@
+Nama Kolom,Tipe Data,Keterangan
+id_buku,String,"Kode unik untuk setiap buku, format B001–B304."
+topik,String,"Kategori bidang pembahasan buku. Hanya untuk evaluasi, bukan fitur model."
+judul,String,"Judul buku (generik, tanpa nama topik)."
+deskripsi,String,Penjelasan singkat berisi kata kunci buku. Tidak memuat nama topik.
+id_mhs,String,"Kode anonim mahasiswa, format M001–M200 (pseudonim)."
+urutan,Integer,"Urutan peminjaman buku oleh mahasiswa, mulai dari 0. Peminjaman terakhir dipakai sebagai data uji."
+id_buku,String,Buku yang dipinjam mahasiswa (merujuk ke katalog_buku.csv).
+topik_favorit,String,"Dua topik favorit mahasiswa, dipisah '|'. Hanya untuk evaluasi, bukan fitur model."

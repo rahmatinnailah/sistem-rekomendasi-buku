@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Rekomendasi Buku Perpustakaan</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+  </head>
+  <body>
+    <main class="page">
+      <header class="hero">
+        <p class="eyebrow">Perpustakaan Informatika</p>
+        <h1>Temukan bacaan berikutnya</h1>
+        <p>Cari buku berdasarkan judul atau deskripsi, lalu lihat buku yang serupa.</p>
+      </header>
+
+      <section class="panel" aria-labelledby="book-search-title">
+        <h2 id="book-search-title">Cari buku</h2>
+        <form id="book-search-form">
+          <label for="book-query">Judul atau kata kunci</label>
+          <div class="form-row">
+            <input id="book-query" name="q" type="search" required
+              placeholder="Contoh: machine learning">
+            <button type="submit">Cari buku</button>
+          </div>
+        </form>
+        <p id="book-search-message" class="message" aria-live="polite"></p>
+        <div id="book-results" class="book-list"></div>
+      </section>
+
+      <section class="panel" aria-labelledby="student-title">
+        <h2 id="student-title">Rekomendasi untuk mahasiswa</h2>
+        <form id="student-form">
+          <label for="student-id">ID mahasiswa</label>
+          <div class="form-row">
+            <input id="student-id" name="student_id" type="text" required
+              autocomplete="off" placeholder="Masukkan ID mahasiswa">
+            <button type="submit">Tampilkan rekomendasi</button>
+          </div>
+        </form>
+        <p id="student-message" class="message" aria-live="polite"></p>
+        <div id="student-results" class="book-list"></div>
+      </section>
+    </main>
+
+    <script>
+      const bookSearchForm = document.querySelector("#book-search-form");
+      const bookQuery = document.querySelector("#book-query");
+      const bookResults = document.querySelector("#book-results");
+      const bookSearchMessage = document.querySelector("#book-search-message");
+      const studentForm = document.querySelector("#student-form");
+      const studentId = document.querySelector("#student-id");
+      const studentResults = document.querySelector("#student-results");
+      const studentMessage = document.querySelector("#student-message");
+
+      function addBookCard(container, book, showSimilarButton) {
+        const card = document.createElement("article");
+        card.className = "book-card";
+
+        const title = document.createElement("h3");
+        title.textContent = book.judul || "Judul tidak tersedia";
+        card.append(title);
+
+        const description = document.createElement("p");
+        description.textContent = book.deskripsi || book.alasan || "";
+        card.append(description);
+
+        if (book.kategori) {
+          const category = document.createElement("span");
+          category.className = "category";
+          category.textContent = book.kategori;
+          card.append(category);
+        }
+
+        if (book.skor !== undefined) {
+          const score = document.createElement("p");
+          score.className = "score";
+          score.textContent = `Skor kemiripan: ${Number(book.skor).toFixed(3)}`;
+          card.append(score);
+        }
+
+        if (showSimilarButton) {
+          const button = document.createElement("button");
+          button.type = "button";
+          button.className = "secondary-button";
+          button.textContent = "Tampilkan buku serupa";
+          button.addEventListener("click", () => loadSimilarBooks(book.id_buku));
+          card.append(button);
+        }
+        container.append(card);
+      }
+
+      async function readResponse(response) {
+        const payload = await response.json();
+        if (!response.ok) {
+          throw new Error(payload.message || "Permintaan tidak dapat diproses.");
+        }
+        return payload;
+      }
+
+      async function loadSimilarBooks(bookId) {
+        bookResults.replaceChildren();
+        bookSearchMessage.textContent = "Memuat buku serupa...";
+        try {
+          const payload = await readResponse(
+            await fetch(`/buku/${encodeURIComponent(bookId)}/mirip`)
+          );
+          payload.rekomendasi.forEach((book) => addBookCard(bookResults, book, false));
+          bookSearchMessage.textContent = payload.rekomendasi.length
+            ? `Menampilkan ${payload.rekomendasi.length} buku serupa.`
+            : "Belum ada buku serupa untuk ditampilkan.";
+        } catch (error) {
+          bookSearchMessage.textContent = error.message;
+        }
+      }
+
+      bookSearchForm.addEventListener("submit", async (event) => {
+        event.preventDefault();
+        bookResults.replaceChildren();
+        bookSearchMessage.textContent = "Mencari buku...";
+        try {
+          const query = encodeURIComponent(bookQuery.value.trim());
+          const payload = await readResponse(await fetch(`/buku?q=${query}`));
+          payload.buku.forEach((book) => addBookCard(bookResults, book, true));
+          bookSearchMessage.textContent = payload.buku.length
+            ? `${payload.buku.length} buku ditemukan.`
+            : "Tidak ada buku yang cocok.";
+        } catch (error) {
+          bookSearchMessage.textContent = error.message;
+        }
+      });
+
+      studentForm.addEventListener("submit", async (event) => {
+        event.preventDefault();
+        studentResults.replaceChildren();
+        studentMessage.textContent = "Memuat rekomendasi...";
+        try {
+          const id = encodeURIComponent(studentId.value.trim());
+          const payload = await readResponse(await fetch(`/rekomendasi/${id}`));
+          payload.rekomendasi.forEach((book) => addBookCard(studentResults, book, false));
+          studentMessage.textContent = payload.rekomendasi.length
+            ? `Menampilkan ${payload.rekomendasi.length} rekomendasi.`
+            : "Belum ada rekomendasi untuk ditampilkan.";
+        } catch (error) {
+          studentMessage.textContent = error.message;
+        }
+      });
+    </script>
+  </body>
+</html>

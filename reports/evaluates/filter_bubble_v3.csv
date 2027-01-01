@@ -1,0 +1,5 @@
+Model,topik_unik,daftar_maks_2_topik,porsi_topik_baru,daftar_ada_topik_baru,porsi_topik_dominan,coverage,porsi_slot_10_teratas,buku_tak_direkomendasikan
+Populer,4.056,0.0,0.748,0.998,0.089,0.038,1.0,0.962
+TF-IDF,2.432,0.594,0.036,0.126,0.524,0.918,0.115,0.082
+Hybrid,3.07,0.261,0.182,0.58,0.414,0.698,0.33,0.302
+Hybrid+rerank,3.151,0.189,0.196,0.624,0.4,0.694,0.34,0.306

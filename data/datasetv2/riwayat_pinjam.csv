@@ -1,0 +1,1559 @@
+id_mhs,urutan,id_buku,topik_favorit
+M001,0,B040,basis data|rekayasa perangkat lunak
+M001,1,B139,basis data|rekayasa perangkat lunak
+M001,2,B083,basis data|rekayasa perangkat lunak
+M001,3,B190,basis data|rekayasa perangkat lunak
+M001,4,B176,basis data|rekayasa perangkat lunak
+M001,5,B261,basis data|rekayasa perangkat lunak
+M001,6,B172,basis data|rekayasa perangkat lunak
+M001,7,B165,basis data|rekayasa perangkat lunak
+M001,8,B188,basis data|rekayasa perangkat lunak
+M001,9,B181,basis data|rekayasa perangkat lunak
+M001,10,B161,basis data|rekayasa perangkat lunak
+M002,0,B298,matematika komputasi|pemrograman web
+M002,1,B192,matematika komputasi|pemrograman web
+M002,2,B190,matematika komputasi|pemrograman web
+M002,3,B148,matematika komputasi|pemrograman web
+M002,4,B121,matematika komputasi|pemrograman web
+M002,5,B150,matematika komputasi|pemrograman web
+M002,6,B128,matematika komputasi|pemrograman web
+M002,7,B276,matematika komputasi|pemrograman web
+M002,8,B215,matematika komputasi|pemrograman web
+M003,0,B165,rekayasa perangkat lunak|keamanan siber
+M003,1,B148,rekayasa perangkat lunak|keamanan siber
+M003,2,B288,rekayasa perangkat lunak|keamanan siber
+M003,3,B200,rekayasa perangkat lunak|keamanan siber
+M003,4,B214,rekayasa perangkat lunak|keamanan siber
+M003,5,B201,rekayasa perangkat lunak|keamanan siber
+M003,6,B041,rekayasa perangkat lunak|keamanan siber
+M003,7,B171,rekayasa perangkat lunak|keamanan siber
+M003,8,B190,rekayasa perangkat lunak|keamanan siber
+M004,0,B053,jaringan komputer|basis data
+M004,1,B100,jaringan komputer|basis data
+M004,2,B107,jaringan komputer|basis data
+M004,3,B083,jaringan komputer|basis data
+M004,4,B201,jaringan komputer|basis data
+M004,5,B151,jaringan komputer|basis data
+M004,6,B249,jaringan komputer|basis data
+M004,7,B087,jaringan komputer|basis data
+M004,8,B058,jaringan komputer|basis data
+M004,9,B108,jaringan komputer|basis data
+M004,10,B097,jaringan komputer|basis data
+M004,11,B078,jaringan komputer|basis data
+M005,0,B100,basis data|pemrograman web
+M005,1,B058,basis data|pemrograman web
+M005,2,B148,basis data|pemrograman web
+M005,3,B171,basis data|pemrograman web
+M005,4,B084,basis data|pemrograman web
+M005,5,B221,basis data|pemrograman web
+M006,0,B114,pemrograman web|jaringan komputer
+M006,1,B104,pemrograman web|jaringan komputer
+M006,2,B171,pemrograman web|jaringan komputer
+M006,3,B150,pemrograman web|jaringan komputer
+M006,4,B271,pemrograman web|jaringan komputer
+M006,5,B291,pemrograman web|jaringan komputer
+M007,0,B172,rekayasa perangkat lunak|grafika multimedia
+M007,1,B286,rekayasa perangkat lunak|grafika multimedia
+M007,2,B010,rekayasa perangkat lunak|grafika multimedia
+M007,3,B250,rekayasa perangkat lunak|grafika multimedia
+M007,4,B171,rekayasa perangkat lunak|grafika multimedia
+M007,5,B165,rekayasa perangkat lunak|grafika multimedia
+M008,0,B159,jaringan komputer|matematika komputasi
+M008,1,B293,jaringan komputer|matematika komputasi
+M008,2,B061,jaringan komputer|matematika komputasi
+M008,3,B095,jaringan komputer|matematika komputasi
+M008,4,B139,jaringan komputer|matematika komputasi
+M008,5,B297,jaringan komputer|matematika komputasi
+M008,6,B214,jaringan komputer|matematika komputasi
+M008,7,B281,jaringan komputer|matematika komputasi
+M008,8,B100,jaringan komputer|matematika komputasi
+M008,9,B148,jaringan komputer|matematika komputasi
+M009,0,B015,grafika multimedia|kecerdasan buatan
+M009,1,B250,grafika multimedia|kecerdasan buatan
+M009,2,B232,grafika multimedia|kecerdasan buatan
+M009,3,B077,grafika multimedia|kecerdasan buatan
+M010,0,B267,jaringan komputer|matematika komputasi
+M010,1,B294,jaringan komputer|matematika komputasi
+M010,2,B083,jaringan komputer|matematika komputasi
+M010,3,B077,jaringan komputer|matematika komputasi
+M010,4,B148,jaringan komputer|matematika komputasi
+M010,5,B297,jaringan komputer|matematika komputasi
+M010,6,B078,jaringan komputer|matematika komputasi
+M010,7,B302,jaringan komputer|matematika komputasi
+M011,0,B148,keamanan siber|pemrograman web
+M011,1,B198,keamanan siber|pemrograman web
+M011,2,B130,keamanan siber|pemrograman web
+M011,3,B220,keamanan siber|pemrograman web
+M011,4,B124,keamanan siber|pemrograman web
+M011,5,B214,keamanan siber|pemrograman web
+M011,6,B109,keamanan siber|pemrograman web
+M011,7,B265,keamanan siber|pemrograman web
+M012,0,B168,basis data|rekayasa perangkat lunak
+M012,1,B148,basis data|rekayasa perangkat lunak
+M012,2,B190,basis data|rekayasa perangkat lunak
+M012,3,B245,basis data|rekayasa perangkat lunak
+M012,4,B171,basis data|rekayasa perangkat lunak
+M013,0,B197,matematika komputasi|keamanan siber
+M013,1,B201,matematika komputasi|keamanan siber
+M013,2,B018,matematika komputasi|keamanan siber
+M013,3,B214,matematika komputasi|keamanan siber
+M013,4,B300,matematika komputasi|keamanan siber
+M013,5,B171,matematika komputasi|keamanan siber
+M013,6,B199,matematika komputasi|keamanan siber
+M013,7,B192,matematika komputasi|keamanan siber
+M013,8,B289,matematika komputasi|keamanan siber
+M013,9,B193,matematika komputasi|keamanan siber
+M014,0,B214,grafika multimedia|keamanan siber
+M014,1,B206,grafika multimedia|keamanan siber
+M014,2,B263,grafika multimedia|keamanan siber
+M014,3,B207,grafika multimedia|keamanan siber
+M015,0,B190,rekayasa perangkat lunak|jaringan komputer
+M015,1,B099,rekayasa perangkat lunak|jaringan komputer
+M015,2,B104,rekayasa perangkat lunak|jaringan komputer
+M015,3,B107,rekayasa perangkat lunak|jaringan komputer
+M015,4,B214,rekayasa perangkat lunak|jaringan komputer
+M015,5,B058,rekayasa perangkat lunak|jaringan komputer
+M015,6,B178,rekayasa perangkat lunak|jaringan komputer
+M016,0,B302,grafika multimedia|matematika komputasi
+M016,1,B214,grafika multimedia|matematika komputasi
+M016,2,B291,grafika multimedia|matematika komputasi
+M016,3,B277,grafika multimedia|matematika komputasi
+M017,0,B150,grafika multimedia|pemrograman web
+M017,1,B011,grafika multimedia|pemrograman web
+M017,2,B228,grafika multimedia|pemrograman web
+M017,3,B197,grafika multimedia|pemrograman web
+M017,4,B207,grafika multimedia|pemrograman web
+M017,5,B148,grafika multimedia|pemrograman web
+M017,6,B121,grafika multimedia|pemrograman web
+M018,0,B190,grafika multimedia|pemrograman web
+M018,1,B141,grafika multimedia|pemrograman web
+M018,2,B298,grafika multimedia|pemrograman web
+M018,3,B083,grafika multimedia|pemrograman web
+M018,4,B171,grafika multimedia|pemrograman web
+M018,5,B148,grafika multimedia|pemrograman web
+M018,6,B150,grafika multimedia|pemrograman web
+M019,0,B190,rekayasa perangkat lunak|pemrograman web
+M019,1,B139,rekayasa perangkat lunak|pemrograman web
+M019,2,B174,rekayasa perangkat lunak|pemrograman web
+M019,3,B130,rekayasa perangkat lunak|pemrograman web
+M020,0,B298,jaringan komputer|matematika komputasi
+M020,1,B282,jaringan komputer|matematika komputasi
+M020,2,B302,jaringan komputer|matematika komputasi
+M020,3,B077,jaringan komputer|matematika komputasi
+M020,4,B286,jaringan komputer|matematika komputasi
+M020,5,B096,jaringan komputer|matematika komputasi
+M021,0,B154,rekayasa perangkat lunak|jaringan komputer
+M021,1,B190,rekayasa perangkat lunak|jaringan komputer
+M021,2,B165,rekayasa perangkat lunak|jaringan komputer
+M021,3,B201,rekayasa perangkat lunak|jaringan komputer
+M021,4,B159,rekayasa perangkat lunak|jaringan komputer
+M021,5,B214,rekayasa perangkat lunak|jaringan komputer
+M021,6,B186,rekayasa perangkat lunak|jaringan komputer
+M022,0,B226,basis data|keamanan siber
+M022,1,B094,basis data|keamanan siber
+M022,2,B194,basis data|keamanan siber
+M022,3,B216,basis data|keamanan siber
+M022,4,B055,basis data|keamanan siber
+M022,5,B214,basis data|keamanan siber
+M022,6,B212,basis data|keamanan siber
+M023,0,B190,kecerdasan buatan|pemrograman web
+M023,1,B185,kecerdasan buatan|pemrograman web
+M023,2,B139,kecerdasan buatan|pemrograman web
+M023,3,B148,kecerdasan buatan|pemrograman web
+M023,4,B135,kecerdasan buatan|pemrograman web
+M023,5,B165,kecerdasan buatan|pemrograman web
+M023,6,B278,kecerdasan buatan|pemrograman web
+M023,7,B198,kecerdasan buatan|pemrograman web
+M023,8,B008,kecerdasan buatan|pemrograman web
+M023,9,B201,kecerdasan buatan|pemrograman web
+M023,10,B214,kecerdasan buatan|pemrograman web
+M023,11,B010,kecerdasan buatan|pemrograman web
+M024,0,B028,kecerdasan buatan|keamanan siber
+M024,1,B018,kecerdasan buatan|keamanan siber
+M024,2,B221,kecerdasan buatan|keamanan siber
+M024,3,B192,kecerdasan buatan|keamanan siber
+M024,4,B207,kecerdasan buatan|keamanan siber
+M024,5,B214,kecerdasan buatan|keamanan siber
+M024,6,B206,kecerdasan buatan|keamanan siber
+M024,7,B202,kecerdasan buatan|keamanan siber
+M024,8,B041,kecerdasan buatan|keamanan siber
+M024,9,B082,kecerdasan buatan|keamanan siber
+M024,10,B004,kecerdasan buatan|keamanan siber
+M024,11,B084,kecerdasan buatan|keamanan siber
+M025,0,B168,grafika multimedia|basis data
+M025,1,B058,grafika multimedia|basis data
+M025,2,B263,grafika multimedia|basis data
+M025,3,B190,grafika multimedia|basis data
+M026,0,B186,rekayasa perangkat lunak|basis data
+M026,1,B190,rekayasa perangkat lunak|basis data
+M026,2,B287,rekayasa perangkat lunak|basis data
+M026,3,B168,rekayasa perangkat lunak|basis data
+M026,4,B167,rekayasa perangkat lunak|basis data
+M026,5,B148,rekayasa perangkat lunak|basis data
+M026,6,B276,rekayasa perangkat lunak|basis data
+M026,7,B166,rekayasa perangkat lunak|basis data
+M026,8,B171,rekayasa perangkat lunak|basis data
+M027,0,B081,matematika komputasi|jaringan komputer
+M027,1,B291,matematika komputasi|jaringan komputer
+M027,2,B083,matematika komputasi|jaringan komputer
+M027,3,B171,matematika komputasi|jaringan komputer
+M027,4,B099,matematika komputasi|jaringan komputer
+M027,5,B018,matematika komputasi|jaringan komputer
+M027,6,B148,matematika komputasi|jaringan komputer
+M027,7,B298,matematika komputasi|jaringan komputer
+M028,0,B018,grafika multimedia|kecerdasan buatan
+M028,1,B050,grafika multimedia|kecerdasan buatan
+M028,2,B136,grafika multimedia|kecerdasan buatan
+M028,3,B148,grafika multimedia|kecerdasan buatan
+M028,4,B198,grafika multimedia|kecerdasan buatan
+M028,5,B244,grafika multimedia|kecerdasan buatan
+M028,6,B010,grafika multimedia|kecerdasan buatan
+M028,7,B234,grafika multimedia|kecerdasan buatan
+M029,0,B150,pemrograman web|matematika komputasi
+M029,1,B133,pemrograman web|matematika komputasi
+M029,2,B279,pemrograman web|matematika komputasi
+M029,3,B116,pemrograman web|matematika komputasi
+M029,4,B139,pemrograman web|matematika komputasi
+M029,5,B275,pemrograman web|matematika komputasi
+M029,6,B148,pemrograman web|matematika komputasi
+M029,7,B296,pemrograman web|matematika komputasi
+M029,8,B121,pemrograman web|matematika komputasi
+M029,9,B273,pemrograman web|matematika komputasi
+M030,0,B148,grafika multimedia|keamanan siber
+M030,1,B146,grafika multimedia|keamanan siber
+M030,2,B200,grafika multimedia|keamanan siber
+M030,3,B255,grafika multimedia|keamanan siber
+M030,4,B214,grafika multimedia|keamanan siber
+M030,5,B125,grafika multimedia|keamanan siber
+M030,6,B100,grafika multimedia|keamanan siber
+M030,7,B206,grafika multimedia|keamanan siber
+M030,8,B282,grafika multimedia|keamanan siber
+M031,0,B010,matematika komputasi|pemrograman web
+M031,1,B202,matematika komputasi|pemrograman web
+M031,2,B215,matematika komputasi|pemrograman web
+M031,3,B060,matematika komputasi|pemrograman web
+M031,4,B298,matematika komputasi|pemrograman web
+M031,5,B120,matematika komputasi|pemrograman web
+M031,6,B237,matematika komputasi|pemrograman web
+M031,7,B150,matematika komputasi|pemrograman web
+M032,0,B100,pemrograman web|jaringan komputer
+M032,1,B061,pemrograman web|jaringan komputer
+M032,2,B148,pemrograman web|jaringan komputer
+M032,3,B146,pemrograman web|jaringan komputer
+M032,4,B136,pemrograman web|jaringan komputer
+M033,0,B214,keamanan siber|basis data
+M033,1,B001,keamanan siber|basis data
+M033,2,B051,keamanan siber|basis data
+M033,3,B026,keamanan siber|basis data
+M033,4,B061,keamanan siber|basis data
+M033,5,B183,keamanan siber|basis data
+M033,6,B058,keamanan siber|basis data
+M033,7,B010,keamanan siber|basis data
+M033,8,B258,keamanan siber|basis data
+M033,9,B148,keamanan siber|basis data
+M034,0,B190,basis data|pemrograman web
+M034,1,B150,basis data|pemrograman web
+M034,2,B051,basis data|pemrograman web
+M034,3,B100,basis data|pemrograman web
+M034,4,B139,basis data|pemrograman web
+M035,0,B165,grafika multimedia|rekayasa perangkat lunak
+M035,1,B256,grafika multimedia|rekayasa perangkat lunak
+M035,2,B066,grafika multimedia|rekayasa perangkat lunak
+M035,3,B001,grafika multimedia|rekayasa perangkat lunak
+M035,4,B238,grafika multimedia|rekayasa perangkat lunak
+M035,5,B031,grafika multimedia|rekayasa perangkat lunak
+M035,6,B190,grafika multimedia|rekayasa perangkat lunak
+M035,7,B214,grafika multimedia|rekayasa perangkat lunak
+M035,8,B183,grafika multimedia|rekayasa perangkat lunak
+M035,9,B239,grafika multimedia|rekayasa perangkat lunak
+M035,10,B263,grafika multimedia|rekayasa perangkat lunak
+M036,0,B061,jaringan komputer|basis data
+M036,1,B057,jaringan komputer|basis data
+M036,2,B148,jaringan komputer|basis data
+M036,3,B286,jaringan komputer|basis data
+M036,4,B214,jaringan komputer|basis data
+M036,5,B230,jaringan komputer|basis data
+M037,0,B162,kecerdasan buatan|matematika komputasi
+M037,1,B297,kecerdasan buatan|matematika komputasi
+M037,2,B293,kecerdasan buatan|matematika komputasi
+M037,3,B010,kecerdasan buatan|matematika komputasi
+M037,4,B279,kecerdasan buatan|matematika komputasi
+M037,5,B011,kecerdasan buatan|matematika komputasi
+M037,6,B215,kecerdasan buatan|matematika komputasi
+M038,0,B104,jaringan komputer|grafika multimedia
+M038,1,B106,jaringan komputer|grafika multimedia
+M038,2,B100,jaringan komputer|grafika multimedia
+M038,3,B254,jaringan komputer|grafika multimedia
+M038,4,B234,jaringan komputer|grafika multimedia
+M038,5,B244,jaringan komputer|grafika multimedia
+M039,0,B261,kecerdasan buatan|keamanan siber
+M039,1,B150,kecerdasan buatan|keamanan siber
+M039,2,B214,kecerdasan buatan|keamanan siber
+M039,3,B032,kecerdasan buatan|keamanan siber
+M039,4,B011,kecerdasan buatan|keamanan siber
+M039,5,B058,kecerdasan buatan|keamanan siber
+M039,6,B193,kecerdasan buatan|keamanan siber
+M040,0,B190,grafika multimedia|rekayasa perangkat lunak
+M040,1,B169,grafika multimedia|rekayasa perangkat lunak
+M040,2,B171,grafika multimedia|rekayasa perangkat lunak
+M040,3,B189,grafika multimedia|rekayasa perangkat lunak
+M040,4,B165,grafika multimedia|rekayasa perangkat lunak
+M040,5,B058,grafika multimedia|rekayasa perangkat lunak
+M040,6,B170,grafika multimedia|rekayasa perangkat lunak
+M040,7,B225,grafika multimedia|rekayasa perangkat lunak
+M040,8,B258,grafika multimedia|rekayasa perangkat lunak
+M040,9,B056,grafika multimedia|rekayasa perangkat lunak
+M041,0,B214,keamanan siber|basis data
+M041,1,B253,keamanan siber|basis data
+M041,2,B200,keamanan siber|basis data
+M041,3,B148,keamanan siber|basis data
+M041,4,B194,keamanan siber|basis data
+M041,5,B041,keamanan siber|basis data
+M041,6,B215,keamanan siber|basis data
+M041,7,B212,keamanan siber|basis data
+M041,8,B192,keamanan siber|basis data
+M042,0,B192,keamanan siber|kecerdasan buatan
+M042,1,B201,keamanan siber|kecerdasan buatan
+M042,2,B018,keamanan siber|kecerdasan buatan
+M042,3,B181,keamanan siber|kecerdasan buatan
+M043,0,B224,grafika multimedia|keamanan siber
+M043,1,B201,grafika multimedia|keamanan siber
+M043,2,B234,grafika multimedia|keamanan siber
+M043,3,B258,grafika multimedia|keamanan siber
+M043,4,B191,grafika multimedia|keamanan siber
+M043,5,B214,grafika multimedia|keamanan siber
+M044,0,B010,keamanan siber|basis data
+M044,1,B048,keamanan siber|basis data
+M044,2,B081,keamanan siber|basis data
+M044,3,B171,keamanan siber|basis data
+M045,0,B171,rekayasa perangkat lunak|kecerdasan buatan
+M045,1,B200,rekayasa perangkat lunak|kecerdasan buatan
+M045,2,B011,rekayasa perangkat lunak|kecerdasan buatan
+M045,3,B018,rekayasa perangkat lunak|kecerdasan buatan
+M045,4,B012,rekayasa perangkat lunak|kecerdasan buatan
+M046,0,B042,pemrograman web|basis data
+M046,1,B159,pemrograman web|basis data
+M046,2,B045,pemrograman web|basis data
+M046,3,B190,pemrograman web|basis data
+M046,4,B058,pemrograman web|basis data
+M046,5,B152,pemrograman web|basis data
+M046,6,B148,pemrograman web|basis data
+M046,7,B139,pemrograman web|basis data
+M046,8,B051,pemrograman web|basis data
+M046,9,B117,pemrograman web|basis data
+M047,0,B193,kecerdasan buatan|rekayasa perangkat lunak
+M047,1,B169,kecerdasan buatan|rekayasa perangkat lunak
+M047,2,B107,kecerdasan buatan|rekayasa perangkat lunak
+M047,3,B148,kecerdasan buatan|rekayasa perangkat lunak
+M047,4,B037,kecerdasan buatan|rekayasa perangkat lunak
+M048,0,B244,grafika multimedia|basis data
+M048,1,B148,grafika multimedia|basis data
+M048,2,B241,grafika multimedia|basis data
+M048,3,B063,grafika multimedia|basis data
+M048,4,B058,grafika multimedia|basis data
+M048,5,B172,grafika multimedia|basis data
+M048,6,B049,grafika multimedia|basis data
+M048,7,B051,grafika multimedia|basis data
+M048,8,B031,grafika multimedia|basis data
+M049,0,B098,grafika multimedia|basis data
+M049,1,B254,grafika multimedia|basis data
+M049,2,B066,grafika multimedia|basis data
+M049,3,B048,grafika multimedia|basis data
+M049,4,B260,grafika multimedia|basis data
+M049,5,B258,grafika multimedia|basis data
+M049,6,B239,grafika multimedia|basis data
+M049,7,B300,grafika multimedia|basis data
+M049,8,B058,grafika multimedia|basis data
+M049,9,B256,grafika multimedia|basis data
+M049,10,B249,grafika multimedia|basis data
+M049,11,B127,grafika multimedia|basis data
+M050,0,B073,kecerdasan buatan|basis data
+M050,1,B150,kecerdasan buatan|basis data
+M050,2,B011,kecerdasan buatan|basis data
+M050,3,B281,kecerdasan buatan|basis data
+M050,4,B142,kecerdasan buatan|basis data
+M050,5,B051,kecerdasan buatan|basis data
+M050,6,B047,kecerdasan buatan|basis data
+M050,7,B032,kecerdasan buatan|basis data
+M050,8,B148,kecerdasan buatan|basis data
+M050,9,B129,kecerdasan buatan|basis data
+M051,0,B304,matematika komputasi|jaringan komputer
+M051,1,B296,matematika komputasi|jaringan komputer
+M051,2,B297,matematika komputasi|jaringan komputer
+M051,3,B291,matematika komputasi|jaringan komputer
+M051,4,B080,matematika komputasi|jaringan komputer
+M051,5,B245,matematika komputasi|jaringan komputer
+M052,0,B148,grafika multimedia|kecerdasan buatan
+M052,1,B257,grafika multimedia|kecerdasan buatan
+M052,2,B036,grafika multimedia|kecerdasan buatan
+M052,3,B013,grafika multimedia|kecerdasan buatan
+M052,4,B011,grafika multimedia|kecerdasan buatan
+M052,5,B254,grafika multimedia|kecerdasan buatan
+M052,6,B256,grafika multimedia|kecerdasan buatan
+M052,7,B100,grafika multimedia|kecerdasan buatan
+M053,0,B190,rekayasa perangkat lunak|jaringan komputer
+M053,1,B170,rekayasa perangkat lunak|jaringan komputer
+M053,2,B166,rekayasa perangkat lunak|jaringan komputer
+M053,3,B214,rekayasa perangkat lunak|jaringan komputer
+M053,4,B107,rekayasa perangkat lunak|jaringan komputer
+M053,5,B205,rekayasa perangkat lunak|jaringan komputer
+M053,6,B089,rekayasa perangkat lunak|jaringan komputer
+M053,7,B169,rekayasa perangkat lunak|jaringan komputer
+M053,8,B018,rekayasa perangkat lunak|jaringan komputer
+M054,0,B104,kecerdasan buatan|pemrograman web
+M054,1,B148,kecerdasan buatan|pemrograman web
+M054,2,B133,kecerdasan buatan|pemrograman web
+M054,3,B011,kecerdasan buatan|pemrograman web
+M054,4,B150,kecerdasan buatan|pemrograman web
+M054,5,B130,kecerdasan buatan|pemrograman web
+M054,6,B018,kecerdasan buatan|pemrograman web
+M054,7,B005,kecerdasan buatan|pemrograman web
+M054,8,B155,kecerdasan buatan|pemrograman web
+M054,9,B010,kecerdasan buatan|pemrograman web
+M054,10,B204,kecerdasan buatan|pemrograman web
+M055,0,B065,grafika multimedia|rekayasa perangkat lunak
+M055,1,B190,grafika multimedia|rekayasa perangkat lunak
+M055,2,B201,grafika multimedia|rekayasa perangkat lunak
+M055,3,B171,grafika multimedia|rekayasa perangkat lunak
+M055,4,B299,grafika multimedia|rekayasa perangkat lunak
+M055,5,B252,grafika multimedia|rekayasa perangkat lunak
+M055,6,B247,grafika multimedia|rekayasa perangkat lunak
+M055,7,B011,grafika multimedia|rekayasa perangkat lunak
+M055,8,B197,grafika multimedia|rekayasa perangkat lunak
+M055,9,B257,grafika multimedia|rekayasa perangkat lunak
+M055,10,B261,grafika multimedia|rekayasa perangkat lunak
+M055,11,B182,grafika multimedia|rekayasa perangkat lunak
+M056,0,B190,rekayasa perangkat lunak|grafika multimedia
+M056,1,B234,rekayasa perangkat lunak|grafika multimedia
+M056,2,B073,rekayasa perangkat lunak|grafika multimedia
+M056,3,B171,rekayasa perangkat lunak|grafika multimedia
+M056,4,B214,rekayasa perangkat lunak|grafika multimedia
+M056,5,B168,rekayasa perangkat lunak|grafika multimedia
+M056,6,B246,rekayasa perangkat lunak|grafika multimedia
+M056,7,B161,rekayasa perangkat lunak|grafika multimedia
+M056,8,B094,rekayasa perangkat lunak|grafika multimedia
+M056,9,B262,rekayasa perangkat lunak|grafika multimedia
+M056,10,B026,rekayasa perangkat lunak|grafika multimedia
+M056,11,B183,rekayasa perangkat lunak|grafika multimedia
+M057,0,B026,kecerdasan buatan|pemrograman web
+M057,1,B149,kecerdasan buatan|pemrograman web
+M057,2,B011,kecerdasan buatan|pemrograman web
+M057,3,B148,kecerdasan buatan|pemrograman web
+M058,0,B100,jaringan komputer|keamanan siber
+M058,1,B214,jaringan komputer|keamanan siber
+M058,2,B293,jaringan komputer|keamanan siber
+M058,3,B114,jaringan komputer|keamanan siber
+M058,4,B148,jaringan komputer|keamanan siber
+M058,5,B084,jaringan komputer|keamanan siber
+M058,6,B202,jaringan komputer|keamanan siber
+M058,7,B207,jaringan komputer|keamanan siber
+M058,8,B206,jaringan komputer|keamanan siber
+M058,9,B082,jaringan komputer|keamanan siber
+M058,10,B056,jaringan komputer|keamanan siber
+M059,0,B171,grafika multimedia|kecerdasan buatan
+M059,1,B245,grafika multimedia|kecerdasan buatan
+M059,2,B291,grafika multimedia|kecerdasan buatan
+M059,3,B100,grafika multimedia|kecerdasan buatan
+M060,0,B070,rekayasa perangkat lunak|basis data
+M060,1,B058,rekayasa perangkat lunak|basis data
+M060,2,B171,rekayasa perangkat lunak|basis data
+M060,3,B190,rekayasa perangkat lunak|basis data
+M060,4,B295,rekayasa perangkat lunak|basis data
+M060,5,B169,rekayasa perangkat lunak|basis data
+M060,6,B148,rekayasa perangkat lunak|basis data
+M060,7,B165,rekayasa perangkat lunak|basis data
+M060,8,B174,rekayasa perangkat lunak|basis data
+M060,9,B100,rekayasa perangkat lunak|basis data
+M060,10,B214,rekayasa perangkat lunak|basis data
+M060,11,B011,rekayasa perangkat lunak|basis data
+M061,0,B020,keamanan siber|kecerdasan buatan
+M061,1,B171,keamanan siber|kecerdasan buatan
+M061,2,B011,keamanan siber|kecerdasan buatan
+M061,3,B214,keamanan siber|kecerdasan buatan
+M061,4,B193,keamanan siber|kecerdasan buatan
+M061,5,B201,keamanan siber|kecerdasan buatan
+M061,6,B194,keamanan siber|kecerdasan buatan
+M062,0,B012,basis data|kecerdasan buatan
+M062,1,B036,basis data|kecerdasan buatan
+M062,2,B011,basis data|kecerdasan buatan
+M062,3,B281,basis data|kecerdasan buatan
+M062,4,B018,basis data|kecerdasan buatan
+M062,5,B013,basis data|kecerdasan buatan
+M062,6,B026,basis data|kecerdasan buatan
+M062,7,B214,basis data|kecerdasan buatan
+M062,8,B070,basis data|kecerdasan buatan
+M062,9,B065,basis data|kecerdasan buatan
+M062,10,B050,basis data|kecerdasan buatan
+M062,11,B101,basis data|kecerdasan buatan
+M063,0,B070,kecerdasan buatan|basis data
+M063,1,B022,kecerdasan buatan|basis data
+M063,2,B058,kecerdasan buatan|basis data
+M063,3,B121,kecerdasan buatan|basis data
+M063,4,B004,kecerdasan buatan|basis data
+M063,5,B148,kecerdasan buatan|basis data
+M063,6,B031,kecerdasan buatan|basis data
+M063,7,B037,kecerdasan buatan|basis data
+M063,8,B018,kecerdasan buatan|basis data
+M063,9,B011,kecerdasan buatan|basis data
+M063,10,B012,kecerdasan buatan|basis data
+M063,11,B005,kecerdasan buatan|basis data
+M064,0,B119,keamanan siber|basis data
+M064,1,B234,keamanan siber|basis data
+M064,2,B194,keamanan siber|basis data
+M064,3,B211,keamanan siber|basis data
+M064,4,B192,keamanan siber|basis data
+M064,5,B198,keamanan siber|basis data
+M064,6,B058,keamanan siber|basis data
+M064,7,B193,keamanan siber|basis data
+M064,8,B195,keamanan siber|basis data
+M064,9,B061,keamanan siber|basis data
+M064,10,B172,keamanan siber|basis data
+M065,0,B150,keamanan siber|rekayasa perangkat lunak
+M065,1,B165,keamanan siber|rekayasa perangkat lunak
+M065,2,B148,keamanan siber|rekayasa perangkat lunak
+M065,3,B171,keamanan siber|rekayasa perangkat lunak
+M065,4,B190,keamanan siber|rekayasa perangkat lunak
+M066,0,B018,kecerdasan buatan|jaringan komputer
+M066,1,B201,kecerdasan buatan|jaringan komputer
+M066,2,B113,kecerdasan buatan|jaringan komputer
+M066,3,B171,kecerdasan buatan|jaringan komputer
+M067,0,B170,kecerdasan buatan|keamanan siber
+M067,1,B233,kecerdasan buatan|keamanan siber
+M067,2,B197,kecerdasan buatan|keamanan siber
+M067,3,B171,kecerdasan buatan|keamanan siber
+M067,4,B013,kecerdasan buatan|keamanan siber
+M067,5,B148,kecerdasan buatan|keamanan siber
+M067,6,B016,kecerdasan buatan|keamanan siber
+M067,7,B011,kecerdasan buatan|keamanan siber
+M067,8,B026,kecerdasan buatan|keamanan siber
+M068,0,B051,basis data|keamanan siber
+M068,1,B128,basis data|keamanan siber
+M068,2,B201,basis data|keamanan siber
+M068,3,B187,basis data|keamanan siber
+M068,4,B011,basis data|keamanan siber
+M068,5,B199,basis data|keamanan siber
+M069,0,B190,kecerdasan buatan|rekayasa perangkat lunak
+M069,1,B161,kecerdasan buatan|rekayasa perangkat lunak
+M069,2,B159,kecerdasan buatan|rekayasa perangkat lunak
+M069,3,B171,kecerdasan buatan|rekayasa perangkat lunak
+M069,4,B164,kecerdasan buatan|rekayasa perangkat lunak
+M069,5,B169,kecerdasan buatan|rekayasa perangkat lunak
+M069,6,B187,kecerdasan buatan|rekayasa perangkat lunak
+M069,7,B166,kecerdasan buatan|rekayasa perangkat lunak
+M069,8,B011,kecerdasan buatan|rekayasa perangkat lunak
+M069,9,B201,kecerdasan buatan|rekayasa perangkat lunak
+M069,10,B009,kecerdasan buatan|rekayasa perangkat lunak
+M069,11,B053,kecerdasan buatan|rekayasa perangkat lunak
+M070,0,B150,kecerdasan buatan|grafika multimedia
+M070,1,B011,kecerdasan buatan|grafika multimedia
+M070,2,B247,kecerdasan buatan|grafika multimedia
+M070,3,B171,kecerdasan buatan|grafika multimedia
+M070,4,B014,kecerdasan buatan|grafika multimedia
+M070,5,B249,kecerdasan buatan|grafika multimedia
+M070,6,B170,kecerdasan buatan|grafika multimedia
+M070,7,B194,kecerdasan buatan|grafika multimedia
+M070,8,B250,kecerdasan buatan|grafika multimedia
+M070,9,B019,kecerdasan buatan|grafika multimedia
+M071,0,B269,jaringan komputer|matematika komputasi
+M071,1,B128,jaringan komputer|matematika komputasi
+M071,2,B100,jaringan komputer|matematika komputasi
+M071,3,B171,jaringan komputer|matematika komputasi
+M071,4,B291,jaringan komputer|matematika komputasi
+M071,5,B148,jaringan komputer|matematika komputasi
+M071,6,B094,jaringan komputer|matematika komputasi
+M071,7,B078,jaringan komputer|matematika komputasi
+M072,0,B281,matematika komputasi|grafika multimedia
+M072,1,B250,matematika komputasi|grafika multimedia
+M072,2,B148,matematika komputasi|grafika multimedia
+M072,3,B291,matematika komputasi|grafika multimedia
+M072,4,B298,matematika komputasi|grafika multimedia
+M073,0,B197,basis data|keamanan siber
+M073,1,B011,basis data|keamanan siber
+M073,2,B067,basis data|keamanan siber
+M073,3,B049,basis data|keamanan siber
+M073,4,B061,basis data|keamanan siber
+M073,5,B178,basis data|keamanan siber
+M073,6,B213,basis data|keamanan siber
+M073,7,B051,basis data|keamanan siber
+M073,8,B201,basis data|keamanan siber
+M073,9,B205,basis data|keamanan siber
+M074,0,B148,rekayasa perangkat lunak|pemrograman web
+M074,1,B255,rekayasa perangkat lunak|pemrograman web
+M074,2,B150,rekayasa perangkat lunak|pemrograman web
+M074,3,B190,rekayasa perangkat lunak|pemrograman web
+M074,4,B183,rekayasa perangkat lunak|pemrograman web
+M074,5,B161,rekayasa perangkat lunak|pemrograman web
+M074,6,B117,rekayasa perangkat lunak|pemrograman web
+M074,7,B107,rekayasa perangkat lunak|pemrograman web
+M074,8,B105,rekayasa perangkat lunak|pemrograman web
+M075,0,B181,jaringan komputer|rekayasa perangkat lunak
+M075,1,B165,jaringan komputer|rekayasa perangkat lunak
+M075,2,B100,jaringan komputer|rekayasa perangkat lunak
+M075,3,B091,jaringan komputer|rekayasa perangkat lunak
+M075,4,B163,jaringan komputer|rekayasa perangkat lunak
+M075,5,B171,jaringan komputer|rekayasa perangkat lunak
+M075,6,B010,jaringan komputer|rekayasa perangkat lunak
+M076,0,B214,rekayasa perangkat lunak|pemrograman web
+M076,1,B150,rekayasa perangkat lunak|pemrograman web
+M076,2,B190,rekayasa perangkat lunak|pemrograman web
+M076,3,B148,rekayasa perangkat lunak|pemrograman web
+M076,4,B188,rekayasa perangkat lunak|pemrograman web
+M076,5,B170,rekayasa perangkat lunak|pemrograman web
+M076,6,B141,rekayasa perangkat lunak|pemrograman web
+M076,7,B137,rekayasa perangkat lunak|pemrograman web
+M076,8,B145,rekayasa perangkat lunak|pemrograman web
+M077,0,B171,kecerdasan buatan|rekayasa perangkat lunak
+M077,1,B215,kecerdasan buatan|rekayasa perangkat lunak
+M077,2,B011,kecerdasan buatan|rekayasa perangkat lunak
+M077,3,B010,kecerdasan buatan|rekayasa perangkat lunak
+M077,4,B026,kecerdasan buatan|rekayasa perangkat lunak
+M077,5,B148,kecerdasan buatan|rekayasa perangkat lunak
+M077,6,B038,kecerdasan buatan|rekayasa perangkat lunak
+M077,7,B168,kecerdasan buatan|rekayasa perangkat lunak
+M077,8,B190,kecerdasan buatan|rekayasa perangkat lunak
+M077,9,B022,kecerdasan buatan|rekayasa perangkat lunak
+M077,10,B262,kecerdasan buatan|rekayasa perangkat lunak
+M078,0,B059,pemrograman web|basis data
+M078,1,B298,pemrograman web|basis data
+M078,2,B271,pemrograman web|basis data
+M078,3,B058,pemrograman web|basis data
+M078,4,B148,pemrograman web|basis data
+M078,5,B139,pemrograman web|basis data
+M078,6,B150,pemrograman web|basis data
+M079,0,B250,grafika multimedia|matematika komputasi
+M079,1,B190,grafika multimedia|matematika komputasi
+M079,2,B234,grafika multimedia|matematika komputasi
+M079,3,B295,grafika multimedia|matematika komputasi
+M079,4,B291,grafika multimedia|matematika komputasi
+M079,5,B274,grafika multimedia|matematika komputasi
+M080,0,B288,basis data|matematika komputasi
+M080,1,B061,basis data|matematika komputasi
+M080,2,B277,basis data|matematika komputasi
+M080,3,B058,basis data|matematika komputasi
+M080,4,B296,basis data|matematika komputasi
+M080,5,B234,basis data|matematika komputasi
+M081,0,B018,basis data|pemrograman web
+M081,1,B150,basis data|pemrograman web
+M081,2,B133,basis data|pemrograman web
+M081,3,B089,basis data|pemrograman web
+M081,4,B120,basis data|pemrograman web
+M081,5,B135,basis data|pemrograman web
+M082,0,B245,basis data|kecerdasan buatan
+M082,1,B053,basis data|kecerdasan buatan
+M082,2,B032,basis data|kecerdasan buatan
+M082,3,B038,basis data|kecerdasan buatan
+M082,4,B026,basis data|kecerdasan buatan
+M082,5,B023,basis data|kecerdasan buatan
+M082,6,B011,basis data|kecerdasan buatan
+M082,7,B218,basis data|kecerdasan buatan
+M082,8,B118,basis data|kecerdasan buatan
+M082,9,B150,basis data|kecerdasan buatan
+M082,10,B058,basis data|kecerdasan buatan
+M083,0,B026,basis data|kecerdasan buatan
+M083,1,B214,basis data|kecerdasan buatan
+M083,2,B076,basis data|kecerdasan buatan
+M083,3,B058,basis data|kecerdasan buatan
+M083,4,B038,basis data|kecerdasan buatan
+M083,5,B011,basis data|kecerdasan buatan
+M083,6,B171,basis data|kecerdasan buatan
+M083,7,B056,basis data|kecerdasan buatan
+M083,8,B025,basis data|kecerdasan buatan
+M084,0,B083,jaringan komputer|matematika komputasi
+M084,1,B100,jaringan komputer|matematika komputasi
+M084,2,B108,jaringan komputer|matematika komputasi
+M084,3,B300,jaringan komputer|matematika komputasi
+M084,4,B190,jaringan komputer|matematika komputasi
+M084,5,B303,jaringan komputer|matematika komputasi
+M084,6,B094,jaringan komputer|matematika komputasi
+M084,7,B293,jaringan komputer|matematika komputasi
+M084,8,B148,jaringan komputer|matematika komputasi
+M084,9,B193,jaringan komputer|matematika komputasi
+M084,10,B077,jaringan komputer|matematika komputasi
+M085,0,B148,pemrograman web|rekayasa perangkat lunak
+M085,1,B190,pemrograman web|rekayasa perangkat lunak
+M085,2,B207,pemrograman web|rekayasa perangkat lunak
+M085,3,B192,pemrograman web|rekayasa perangkat lunak
+M085,4,B114,pemrograman web|rekayasa perangkat lunak
+M085,5,B186,pemrograman web|rekayasa perangkat lunak
+M085,6,B080,pemrograman web|rekayasa perangkat lunak
+M085,7,B058,pemrograman web|rekayasa perangkat lunak
+M085,8,B181,pemrograman web|rekayasa perangkat lunak
+M086,0,B180,basis data|jaringan komputer
+M086,1,B150,basis data|jaringan komputer
+M086,2,B064,basis data|jaringan komputer
+M086,3,B100,basis data|jaringan komputer
+M086,4,B101,basis data|jaringan komputer
+M087,0,B190,rekayasa perangkat lunak|pemrograman web
+M087,1,B026,rekayasa perangkat lunak|pemrograman web
+M087,2,B115,rekayasa perangkat lunak|pemrograman web
+M087,3,B171,rekayasa perangkat lunak|pemrograman web
+M087,4,B139,rekayasa perangkat lunak|pemrograman web
+M087,5,B186,rekayasa perangkat lunak|pemrograman web
+M087,6,B148,rekayasa perangkat lunak|pemrograman web
+M088,0,B107,jaringan komputer|basis data
+M088,1,B303,jaringan komputer|basis data
+M088,2,B201,jaringan komputer|basis data
+M088,3,B089,jaringan komputer|basis data
+M088,4,B108,jaringan komputer|basis data
+M089,0,B174,keamanan siber|rekayasa perangkat lunak
+M089,1,B198,keamanan siber|rekayasa perangkat lunak
+M089,2,B150,keamanan siber|rekayasa perangkat lunak
+M089,3,B214,keamanan siber|rekayasa perangkat lunak
+M090,0,B171,pemrograman web|grafika multimedia
+M090,1,B148,pemrograman web|grafika multimedia
+M090,2,B121,pemrograman web|grafika multimedia
+M090,3,B190,pemrograman web|grafika multimedia
+M090,4,B137,pemrograman web|grafika multimedia
+M090,5,B261,pemrograman web|grafika multimedia
+M090,6,B234,pemrograman web|grafika multimedia
+M090,7,B128,pemrograman web|grafika multimedia
+M091,0,B190,basis data|rekayasa perangkat lunak
+M091,1,B051,basis data|rekayasa perangkat lunak
+M091,2,B171,basis data|rekayasa perangkat lunak
+M091,3,B181,basis data|rekayasa perangkat lunak
+M092,0,B081,rekayasa perangkat lunak|jaringan komputer
+M092,1,B171,rekayasa perangkat lunak|jaringan komputer
+M092,2,B190,rekayasa perangkat lunak|jaringan komputer
+M092,3,B172,rekayasa perangkat lunak|jaringan komputer
+M092,4,B159,rekayasa perangkat lunak|jaringan komputer
+M092,5,B113,rekayasa perangkat lunak|jaringan komputer
+M092,6,B177,rekayasa perangkat lunak|jaringan komputer
+M093,0,B112,matematika komputasi|jaringan komputer
+M093,1,B273,matematika komputasi|jaringan komputer
+M093,2,B274,matematika komputasi|jaringan komputer
+M093,3,B298,matematika komputasi|jaringan komputer
+M093,4,B084,matematika komputasi|jaringan komputer
+M093,5,B291,matematika komputasi|jaringan komputer
+M094,0,B031,keamanan siber|kecerdasan buatan
+M094,1,B192,keamanan siber|kecerdasan buatan
+M094,2,B011,keamanan siber|kecerdasan buatan
+M094,3,B218,keamanan siber|kecerdasan buatan
+M094,4,B010,keamanan siber|kecerdasan buatan
+M094,5,B214,keamanan siber|kecerdasan buatan
+M094,6,B176,keamanan siber|kecerdasan buatan
+M095,0,B255,grafika multimedia|kecerdasan buatan
+M095,1,B258,grafika multimedia|kecerdasan buatan
+M095,2,B151,grafika multimedia|kecerdasan buatan
+M095,3,B083,grafika multimedia|kecerdasan buatan
+M095,4,B232,grafika multimedia|kecerdasan buatan
+M095,5,B011,grafika multimedia|kecerdasan buatan
+M095,6,B022,grafika multimedia|kecerdasan buatan
+M095,7,B188,grafika multimedia|kecerdasan buatan
+M096,0,B029,matematika komputasi|basis data
+M096,1,B061,matematika komputasi|basis data
+M096,2,B148,matematika komputasi|basis data
+M096,3,B054,matematika komputasi|basis data
+M096,4,B298,matematika komputasi|basis data
+M096,5,B301,matematika komputasi|basis data
+M096,6,B040,matematika komputasi|basis data
+M096,7,B214,matematika komputasi|basis data
+M096,8,B049,matematika komputasi|basis data
+M097,0,B074,grafika multimedia|basis data
+M097,1,B291,grafika multimedia|basis data
+M097,2,B258,grafika multimedia|basis data
+M097,3,B058,grafika multimedia|basis data
+M097,4,B234,grafika multimedia|basis data
+M097,5,B255,grafika multimedia|basis data
+M097,6,B056,grafika multimedia|basis data
+M097,7,B065,grafika multimedia|basis data
+M098,0,B058,jaringan komputer|matematika komputasi
+M098,1,B283,jaringan komputer|matematika komputasi
+M098,2,B214,jaringan komputer|matematika komputasi
+M098,3,B077,jaringan komputer|matematika komputasi
+M099,0,B026,grafika multimedia|kecerdasan buatan
+M099,1,B264,grafika multimedia|kecerdasan buatan
+M099,2,B033,grafika multimedia|kecerdasan buatan
+M099,3,B251,grafika multimedia|kecerdasan buatan
+M100,0,B135,matematika komputasi|keamanan siber
+M100,1,B295,matematika komputasi|keamanan siber
+M100,2,B271,matematika komputasi|keamanan siber
+M100,3,B298,matematika komputasi|keamanan siber
+M100,4,B274,matematika komputasi|keamanan siber
+M100,5,B192,matematika komputasi|keamanan siber
+M101,0,B190,jaringan komputer|rekayasa perangkat lunak
+M101,1,B185,jaringan komputer|rekayasa perangkat lunak
+M101,2,B114,jaringan komputer|rekayasa perangkat lunak
+M101,3,B094,jaringan komputer|rekayasa perangkat lunak
+M101,4,B159,jaringan komputer|rekayasa perangkat lunak
+M101,5,B156,jaringan komputer|rekayasa perangkat lunak
+M101,6,B098,jaringan komputer|rekayasa perangkat lunak
+M101,7,B187,jaringan komputer|rekayasa perangkat lunak
+M101,8,B090,jaringan komputer|rekayasa perangkat lunak
+M102,0,B291,grafika multimedia|matematika komputasi
+M102,1,B286,grafika multimedia|matematika komputasi
+M102,2,B300,grafika multimedia|matematika komputasi
+M102,3,B236,grafika multimedia|matematika komputasi
+M102,4,B281,grafika multimedia|matematika komputasi
+M102,5,B235,grafika multimedia|matematika komputasi
+M103,0,B073,jaringan komputer|matematika komputasi
+M103,1,B087,jaringan komputer|matematika komputasi
+M103,2,B269,jaringan komputer|matematika komputasi
+M103,3,B111,jaringan komputer|matematika komputasi
+M103,4,B278,jaringan komputer|matematika komputasi
+M103,5,B106,jaringan komputer|matematika komputasi
+M103,6,B010,jaringan komputer|matematika komputasi
+M103,7,B107,jaringan komputer|matematika komputasi
+M103,8,B148,jaringan komputer|matematika komputasi
+M103,9,B154,jaringan komputer|matematika komputasi
+M103,10,B298,jaringan komputer|matematika komputasi
+M103,11,B104,jaringan komputer|matematika komputasi
+M104,0,B159,kecerdasan buatan|pemrograman web
+M104,1,B010,kecerdasan buatan|pemrograman web
+M104,2,B018,kecerdasan buatan|pemrograman web
+M104,3,B128,kecerdasan buatan|pemrograman web
+M104,4,B094,kecerdasan buatan|pemrograman web
+M104,5,B150,kecerdasan buatan|pemrograman web
+M104,6,B105,kecerdasan buatan|pemrograman web
+M104,7,B148,kecerdasan buatan|pemrograman web
+M104,8,B031,kecerdasan buatan|pemrograman web
+M104,9,B121,kecerdasan buatan|pemrograman web
+M104,10,B214,kecerdasan buatan|pemrograman web
+M105,0,B201,keamanan siber|jaringan komputer
+M105,1,B258,keamanan siber|jaringan komputer
+M105,2,B214,keamanan siber|jaringan komputer
+M105,3,B088,keamanan siber|jaringan komputer
+M106,0,B172,rekayasa perangkat lunak|matematika komputasi
+M106,1,B171,rekayasa perangkat lunak|matematika komputasi
+M106,2,B058,rekayasa perangkat lunak|matematika komputasi
+M106,3,B214,rekayasa perangkat lunak|matematika komputasi
+M106,4,B086,rekayasa perangkat lunak|matematika komputasi
+M106,5,B121,rekayasa perangkat lunak|matematika komputasi
+M106,6,B169,rekayasa perangkat lunak|matematika komputasi
+M106,7,B189,rekayasa perangkat lunak|matematika komputasi
+M107,0,B121,rekayasa perangkat lunak|matematika komputasi
+M107,1,B270,rekayasa perangkat lunak|matematika komputasi
+M107,2,B186,rekayasa perangkat lunak|matematika komputasi
+M107,3,B192,rekayasa perangkat lunak|matematika komputasi
+M108,0,B005,kecerdasan buatan|basis data
+M108,1,B008,kecerdasan buatan|basis data
+M108,2,B018,kecerdasan buatan|basis data
+M108,3,B065,kecerdasan buatan|basis data
+M108,4,B011,kecerdasan buatan|basis data
+M108,5,B139,kecerdasan buatan|basis data
+M108,6,B053,kecerdasan buatan|basis data
+M109,0,B193,basis data|keamanan siber
+M109,1,B192,basis data|keamanan siber
+M109,2,B061,basis data|keamanan siber
+M109,3,B067,basis data|keamanan siber
+M109,4,B053,basis data|keamanan siber
+M109,5,B214,basis data|keamanan siber
+M109,6,B200,basis data|keamanan siber
+M109,7,B217,basis data|keamanan siber
+M109,8,B058,basis data|keamanan siber
+M109,9,B056,basis data|keamanan siber
+M109,10,B171,basis data|keamanan siber
+M110,0,B094,matematika komputasi|kecerdasan buatan
+M110,1,B271,matematika komputasi|kecerdasan buatan
+M110,2,B234,matematika komputasi|kecerdasan buatan
+M110,3,B010,matematika komputasi|kecerdasan buatan
+M110,4,B171,matematika komputasi|kecerdasan buatan
+M110,5,B148,matematika komputasi|kecerdasan buatan
+M110,6,B011,matematika komputasi|kecerdasan buatan
+M110,7,B293,matematika komputasi|kecerdasan buatan
+M110,8,B030,matematika komputasi|kecerdasan buatan
+M110,9,B301,matematika komputasi|kecerdasan buatan
+M110,10,B031,matematika komputasi|kecerdasan buatan
+M110,11,B274,matematika komputasi|kecerdasan buatan
+M111,0,B087,pemrograman web|jaringan komputer
+M111,1,B148,pemrograman web|jaringan komputer
+M111,2,B242,pemrograman web|jaringan komputer
+M111,3,B130,pemrograman web|jaringan komputer
+M111,4,B153,pemrograman web|jaringan komputer
+M111,5,B276,pemrograman web|jaringan komputer
+M111,6,B128,pemrograman web|jaringan komputer
+M112,0,B202,basis data|keamanan siber
+M112,1,B080,basis data|keamanan siber
+M112,2,B089,basis data|keamanan siber
+M112,3,B107,basis data|keamanan siber
+M112,4,B074,basis data|keamanan siber
+M112,5,B215,basis data|keamanan siber
+M113,0,B150,matematika komputasi|pemrograman web
+M113,1,B125,matematika komputasi|pemrograman web
+M113,2,B165,matematika komputasi|pemrograman web
+M113,3,B171,matematika komputasi|pemrograman web
+M113,4,B188,matematika komputasi|pemrograman web
+M113,5,B279,matematika komputasi|pemrograman web
+M113,6,B121,matematika komputasi|pemrograman web
+M113,7,B291,matematika komputasi|pemrograman web
+M113,8,B302,matematika komputasi|pemrograman web
+M113,9,B148,matematika komputasi|pemrograman web
+M114,0,B011,pemrograman web|kecerdasan buatan
+M114,1,B141,pemrograman web|kecerdasan buatan
+M114,2,B006,pemrograman web|kecerdasan buatan
+M114,3,B172,pemrograman web|kecerdasan buatan
+M114,4,B279,pemrograman web|kecerdasan buatan
+M114,5,B148,pemrograman web|kecerdasan buatan
+M115,0,B059,pemrograman web|matematika komputasi
+M115,1,B150,pemrograman web|matematika komputasi
+M115,2,B148,pemrograman web|matematika komputasi
+M115,3,B267,pemrograman web|matematika komputasi
+M115,4,B169,pemrograman web|matematika komputasi
+M115,5,B297,pemrograman web|matematika komputasi
+M116,0,B053,basis data|jaringan komputer
+M116,1,B087,basis data|jaringan komputer
+M116,2,B083,basis data|jaringan komputer
+M116,3,B100,basis data|jaringan komputer
+M116,4,B058,basis data|jaringan komputer
+M116,5,B214,basis data|jaringan komputer
+M116,6,B049,basis data|jaringan komputer
+M116,7,B114,basis data|jaringan komputer
+M117,0,B213,keamanan siber|rekayasa perangkat lunak
+M117,1,B197,keamanan siber|rekayasa perangkat lunak
+M117,2,B226,keamanan siber|rekayasa perangkat lunak
+M117,3,B163,keamanan siber|rekayasa perangkat lunak
+M117,4,B200,keamanan siber|rekayasa perangkat lunak
+M117,5,B154,keamanan siber|rekayasa perangkat lunak
+M117,6,B171,keamanan siber|rekayasa perangkat lunak
+M117,7,B214,keamanan siber|rekayasa perangkat lunak
+M117,8,B190,keamanan siber|rekayasa perangkat lunak
+M117,9,B168,keamanan siber|rekayasa perangkat lunak
+M117,10,B202,keamanan siber|rekayasa perangkat lunak
+M117,11,B183,keamanan siber|rekayasa perangkat lunak
+M118,0,B197,jaringan komputer|keamanan siber
+M118,1,B172,jaringan komputer|keamanan siber
+M118,2,B079,jaringan komputer|keamanan siber
+M118,3,B234,jaringan komputer|keamanan siber
+M119,0,B200,jaringan komputer|keamanan siber
+M119,1,B178,jaringan komputer|keamanan siber
+M119,2,B206,jaringan komputer|keamanan siber
+M119,3,B217,jaringan komputer|keamanan siber
+M119,4,B150,jaringan komputer|keamanan siber
+M119,5,B098,jaringan komputer|keamanan siber
+M119,6,B214,jaringan komputer|keamanan siber
+M119,7,B025,jaringan komputer|keamanan siber
+M120,0,B148,kecerdasan buatan|keamanan siber
+M120,1,B031,kecerdasan buatan|keamanan siber
+M120,2,B214,kecerdasan buatan|keamanan siber
+M120,3,B002,kecerdasan buatan|keamanan siber
+M120,4,B206,kecerdasan buatan|keamanan siber
+M120,5,B192,kecerdasan buatan|keamanan siber
+M120,6,B011,kecerdasan buatan|keamanan siber
+M120,7,B234,kecerdasan buatan|keamanan siber
+M120,8,B038,kecerdasan buatan|keamanan siber
+M120,9,B018,kecerdasan buatan|keamanan siber
+M121,0,B234,grafika multimedia|rekayasa perangkat lunak
+M121,1,B006,grafika multimedia|rekayasa perangkat lunak
+M121,2,B172,grafika multimedia|rekayasa perangkat lunak
+M121,3,B237,grafika multimedia|rekayasa perangkat lunak
+M122,0,B171,keamanan siber|rekayasa perangkat lunak
+M122,1,B193,keamanan siber|rekayasa perangkat lunak
+M122,2,B214,keamanan siber|rekayasa perangkat lunak
+M122,3,B082,keamanan siber|rekayasa perangkat lunak
+M123,0,B283,rekayasa perangkat lunak|grafika multimedia
+M123,1,B165,rekayasa perangkat lunak|grafika multimedia
+M123,2,B010,rekayasa perangkat lunak|grafika multimedia
+M123,3,B171,rekayasa perangkat lunak|grafika multimedia
+M123,4,B264,rekayasa perangkat lunak|grafika multimedia
+M124,0,B148,kecerdasan buatan|pemrograman web
+M124,1,B137,kecerdasan buatan|pemrograman web
+M124,2,B118,kecerdasan buatan|pemrograman web
+M124,3,B011,kecerdasan buatan|pemrograman web
+M124,4,B119,kecerdasan buatan|pemrograman web
+M124,5,B214,kecerdasan buatan|pemrograman web
+M124,6,B150,kecerdasan buatan|pemrograman web
+M124,7,B085,kecerdasan buatan|pemrograman web
+M124,8,B018,kecerdasan buatan|pemrograman web
+M125,0,B094,jaringan komputer|grafika multimedia
+M125,1,B295,jaringan komputer|grafika multimedia
+M125,2,B240,jaringan komputer|grafika multimedia
+M125,3,B010,jaringan komputer|grafika multimedia
+M125,4,B199,jaringan komputer|grafika multimedia
+M125,5,B112,jaringan komputer|grafika multimedia
+M125,6,B087,jaringan komputer|grafika multimedia
+M125,7,B089,jaringan komputer|grafika multimedia
+M125,8,B105,jaringan komputer|grafika multimedia
+M125,9,B100,jaringan komputer|grafika multimedia
+M125,10,B157,jaringan komputer|grafika multimedia
+M125,11,B293,jaringan komputer|grafika multimedia
+M126,0,B108,matematika komputasi|jaringan komputer
+M126,1,B092,matematika komputasi|jaringan komputer
+M126,2,B234,matematika komputasi|jaringan komputer
+M126,3,B298,matematika komputasi|jaringan komputer
+M126,4,B046,matematika komputasi|jaringan komputer
+M127,0,B264,jaringan komputer|grafika multimedia
+M127,1,B169,jaringan komputer|grafika multimedia
+M127,2,B148,jaringan komputer|grafika multimedia
+M127,3,B262,jaringan komputer|grafika multimedia
+M128,0,B148,rekayasa perangkat lunak|matematika komputasi
+M128,1,B214,rekayasa perangkat lunak|matematika komputasi
+M128,2,B185,rekayasa perangkat lunak|matematika komputasi
+M128,3,B018,rekayasa perangkat lunak|matematika komputasi
+M128,4,B115,rekayasa perangkat lunak|matematika komputasi
+M128,5,B169,rekayasa perangkat lunak|matematika komputasi
+M128,6,B269,rekayasa perangkat lunak|matematika komputasi
+M128,7,B296,rekayasa perangkat lunak|matematika komputasi
+M128,8,B027,rekayasa perangkat lunak|matematika komputasi
+M128,9,B190,rekayasa perangkat lunak|matematika komputasi
+M129,0,B006,kecerdasan buatan|grafika multimedia
+M129,1,B253,kecerdasan buatan|grafika multimedia
+M129,2,B026,kecerdasan buatan|grafika multimedia
+M129,3,B148,kecerdasan buatan|grafika multimedia
+M129,4,B171,kecerdasan buatan|grafika multimedia
+M129,5,B163,kecerdasan buatan|grafika multimedia
+M129,6,B036,kecerdasan buatan|grafika multimedia
+M129,7,B038,kecerdasan buatan|grafika multimedia
+M129,8,B011,kecerdasan buatan|grafika multimedia
+M129,9,B012,kecerdasan buatan|grafika multimedia
+M130,0,B148,grafika multimedia|pemrograman web
+M130,1,B150,grafika multimedia|pemrograman web
+M130,2,B130,grafika multimedia|pemrograman web
+M130,3,B232,grafika multimedia|pemrograman web
+M130,4,B061,grafika multimedia|pemrograman web
+M130,5,B234,grafika multimedia|pemrograman web
+M130,6,B239,grafika multimedia|pemrograman web
+M130,7,B121,grafika multimedia|pemrograman web
+M131,0,B058,jaringan komputer|matematika komputasi
+M131,1,B279,jaringan komputer|matematika komputasi
+M131,2,B214,jaringan komputer|matematika komputasi
+M131,3,B035,jaringan komputer|matematika komputasi
+M131,4,B077,jaringan komputer|matematika komputasi
+M131,5,B273,jaringan komputer|matematika komputasi
+M131,6,B283,jaringan komputer|matematika komputasi
+M131,7,B298,jaringan komputer|matematika komputasi
+M131,8,B281,jaringan komputer|matematika komputasi
+M131,9,B083,jaringan komputer|matematika komputasi
+M132,0,B177,rekayasa perangkat lunak|keamanan siber
+M132,1,B192,rekayasa perangkat lunak|keamanan siber
+M132,2,B190,rekayasa perangkat lunak|keamanan siber
+M132,3,B169,rekayasa perangkat lunak|keamanan siber
+M132,4,B171,rekayasa perangkat lunak|keamanan siber
+M132,5,B244,rekayasa perangkat lunak|keamanan siber
+M132,6,B281,rekayasa perangkat lunak|keamanan siber
+M133,0,B181,keamanan siber|rekayasa perangkat lunak
+M133,1,B218,keamanan siber|rekayasa perangkat lunak
+M133,2,B197,keamanan siber|rekayasa perangkat lunak
+M133,3,B214,keamanan siber|rekayasa perangkat lunak
+M133,4,B158,keamanan siber|rekayasa perangkat lunak
+M133,5,B035,keamanan siber|rekayasa perangkat lunak
+M133,6,B156,keamanan siber|rekayasa perangkat lunak
+M133,7,B164,keamanan siber|rekayasa perangkat lunak
+M133,8,B125,keamanan siber|rekayasa perangkat lunak
+M134,0,B291,jaringan komputer|kecerdasan buatan
+M134,1,B026,jaringan komputer|kecerdasan buatan
+M134,2,B207,jaringan komputer|kecerdasan buatan
+M134,3,B081,jaringan komputer|kecerdasan buatan
+M134,4,B094,jaringan komputer|kecerdasan buatan
+M134,5,B190,jaringan komputer|kecerdasan buatan
+M134,6,B214,jaringan komputer|kecerdasan buatan
+M134,7,B031,jaringan komputer|kecerdasan buatan
+M134,8,B018,jaringan komputer|kecerdasan buatan
+M134,9,B010,jaringan komputer|kecerdasan buatan
+M135,0,B148,grafika multimedia|keamanan siber
+M135,1,B258,grafika multimedia|keamanan siber
+M135,2,B010,grafika multimedia|keamanan siber
+M135,3,B224,grafika multimedia|keamanan siber
+M135,4,B238,grafika multimedia|keamanan siber
+M135,5,B217,grafika multimedia|keamanan siber
+M135,6,B211,grafika multimedia|keamanan siber
+M136,0,B267,keamanan siber|matematika komputasi
+M136,1,B291,keamanan siber|matematika komputasi
+M136,2,B214,keamanan siber|matematika komputasi
+M136,3,B201,keamanan siber|matematika komputasi
+M136,4,B190,keamanan siber|matematika komputasi
+M136,5,B231,keamanan siber|matematika komputasi
+M136,6,B216,keamanan siber|matematika komputasi
+M137,0,B093,matematika komputasi|jaringan komputer
+M137,1,B114,matematika komputasi|jaringan komputer
+M137,2,B190,matematika komputasi|jaringan komputer
+M137,3,B262,matematika komputasi|jaringan komputer
+M137,4,B098,matematika komputasi|jaringan komputer
+M137,5,B148,matematika komputasi|jaringan komputer
+M137,6,B097,matematika komputasi|jaringan komputer
+M137,7,B095,matematika komputasi|jaringan komputer
+M137,8,B011,matematika komputasi|jaringan komputer
+M137,9,B169,matematika komputasi|jaringan komputer
+M137,10,B220,matematika komputasi|jaringan komputer
+M138,0,B148,kecerdasan buatan|jaringan komputer
+M138,1,B010,kecerdasan buatan|jaringan komputer
+M138,2,B011,kecerdasan buatan|jaringan komputer
+M138,3,B018,kecerdasan buatan|jaringan komputer
+M138,4,B159,kecerdasan buatan|jaringan komputer
+M138,5,B038,kecerdasan buatan|jaringan komputer
+M138,6,B111,kecerdasan buatan|jaringan komputer
+M138,7,B113,kecerdasan buatan|jaringan komputer
+M139,0,B139,pemrograman web|grafika multimedia
+M139,1,B148,pemrograman web|grafika multimedia
+M139,2,B018,pemrograman web|grafika multimedia
+M139,3,B245,pemrograman web|grafika multimedia
+M139,4,B255,pemrograman web|grafika multimedia
+M140,0,B171,rekayasa perangkat lunak|grafika multimedia
+M140,1,B148,rekayasa perangkat lunak|grafika multimedia
+M140,2,B135,rekayasa perangkat lunak|grafika multimedia
+M140,3,B188,rekayasa perangkat lunak|grafika multimedia
+M140,4,B164,rekayasa perangkat lunak|grafika multimedia
+M140,5,B056,rekayasa perangkat lunak|grafika multimedia
+M140,6,B186,rekayasa perangkat lunak|grafika multimedia
+M140,7,B174,rekayasa perangkat lunak|grafika multimedia
+M140,8,B058,rekayasa perangkat lunak|grafika multimedia
+M140,9,B258,rekayasa perangkat lunak|grafika multimedia
+M141,0,B118,jaringan komputer|pemrograman web
+M141,1,B171,jaringan komputer|pemrograman web
+M141,2,B148,jaringan komputer|pemrograman web
+M141,3,B293,jaringan komputer|pemrograman web
+M141,4,B100,jaringan komputer|pemrograman web
+M141,5,B214,jaringan komputer|pemrograman web
+M141,6,B088,jaringan komputer|pemrograman web
+M141,7,B130,jaringan komputer|pemrograman web
+M141,8,B210,jaringan komputer|pemrograman web
+M142,0,B148,rekayasa perangkat lunak|jaringan komputer
+M142,1,B094,rekayasa perangkat lunak|jaringan komputer
+M142,2,B190,rekayasa perangkat lunak|jaringan komputer
+M142,3,B192,rekayasa perangkat lunak|jaringan komputer
+M143,0,B141,jaringan komputer|pemrograman web
+M143,1,B061,jaringan komputer|pemrograman web
+M143,2,B173,jaringan komputer|pemrograman web
+M143,3,B148,jaringan komputer|pemrograman web
+M143,4,B121,jaringan komputer|pemrograman web
+M143,5,B120,jaringan komputer|pemrograman web
+M143,6,B150,jaringan komputer|pemrograman web
+M143,7,B007,jaringan komputer|pemrograman web
+M143,8,B258,jaringan komputer|pemrograman web
+M143,9,B118,jaringan komputer|pemrograman web
+M143,10,B142,jaringan komputer|pemrograman web
+M144,0,B094,rekayasa perangkat lunak|matematika komputasi
+M144,1,B158,rekayasa perangkat lunak|matematika komputasi
+M144,2,B077,rekayasa perangkat lunak|matematika komputasi
+M144,3,B165,rekayasa perangkat lunak|matematika komputasi
+M144,4,B169,rekayasa perangkat lunak|matematika komputasi
+M144,5,B157,rekayasa perangkat lunak|matematika komputasi
+M144,6,B171,rekayasa perangkat lunak|matematika komputasi
+M144,7,B190,rekayasa perangkat lunak|matematika komputasi
+M144,8,B188,rekayasa perangkat lunak|matematika komputasi
+M144,9,B293,rekayasa perangkat lunak|matematika komputasi
+M144,10,B273,rekayasa perangkat lunak|matematika komputasi
+M144,11,B298,rekayasa perangkat lunak|matematika komputasi
+M145,0,B205,keamanan siber|pemrograman web
+M145,1,B214,keamanan siber|pemrograman web
+M145,2,B150,keamanan siber|pemrograman web
+M145,3,B057,keamanan siber|pemrograman web
+M145,4,B149,keamanan siber|pemrograman web
+M145,5,B148,keamanan siber|pemrograman web
+M145,6,B139,keamanan siber|pemrograman web
+M145,7,B133,keamanan siber|pemrograman web
+M146,0,B100,jaringan komputer|basis data
+M146,1,B058,jaringan komputer|basis data
+M146,2,B062,jaringan komputer|basis data
+M146,3,B082,jaringan komputer|basis data
+M146,4,B098,jaringan komputer|basis data
+M146,5,B109,jaringan komputer|basis data
+M147,0,B122,pemrograman web|matematika komputasi
+M147,1,B148,pemrograman web|matematika komputasi
+M147,2,B298,pemrograman web|matematika komputasi
+M147,3,B293,pemrograman web|matematika komputasi
+M147,4,B128,pemrograman web|matematika komputasi
+M148,0,B148,keamanan siber|pemrograman web
+M148,1,B046,keamanan siber|pemrograman web
+M148,2,B150,keamanan siber|pemrograman web
+M148,3,B200,keamanan siber|pemrograman web
+M148,4,B214,keamanan siber|pemrograman web
+M148,5,B218,keamanan siber|pemrograman web
+M148,6,B171,keamanan siber|pemrograman web
+M149,0,B168,rekayasa perangkat lunak|matematika komputasi
+M149,1,B190,rekayasa perangkat lunak|matematika komputasi
+M149,2,B280,rekayasa perangkat lunak|matematika komputasi
+M149,3,B281,rekayasa perangkat lunak|matematika komputasi
+M149,4,B107,rekayasa perangkat lunak|matematika komputasi
+M149,5,B026,rekayasa perangkat lunak|matematika komputasi
+M149,6,B289,rekayasa perangkat lunak|matematika komputasi
+M149,7,B171,rekayasa perangkat lunak|matematika komputasi
+M149,8,B167,rekayasa perangkat lunak|matematika komputasi
+M149,9,B158,rekayasa perangkat lunak|matematika komputasi
+M149,10,B293,rekayasa perangkat lunak|matematika komputasi
+M149,11,B161,rekayasa perangkat lunak|matematika komputasi
+M150,0,B108,jaringan komputer|basis data
+M150,1,B043,jaringan komputer|basis data
+M150,2,B214,jaringan komputer|basis data
+M150,3,B058,jaringan komputer|basis data
+M150,4,B279,jaringan komputer|basis data
+M151,0,B011,matematika komputasi|kecerdasan buatan
+M151,1,B016,matematika komputasi|kecerdasan buatan
+M151,2,B298,matematika komputasi|kecerdasan buatan
+M151,3,B177,matematika komputasi|kecerdasan buatan
+M151,4,B018,matematika komputasi|kecerdasan buatan
+M151,5,B031,matematika komputasi|kecerdasan buatan
+M151,6,B171,matematika komputasi|kecerdasan buatan
+M151,7,B279,matematika komputasi|kecerdasan buatan
+M152,0,B265,kecerdasan buatan|grafika multimedia
+M152,1,B005,kecerdasan buatan|grafika multimedia
+M152,2,B214,kecerdasan buatan|grafika multimedia
+M152,3,B025,kecerdasan buatan|grafika multimedia
+M152,4,B245,kecerdasan buatan|grafika multimedia
+M152,5,B010,kecerdasan buatan|grafika multimedia
+M152,6,B031,kecerdasan buatan|grafika multimedia
+M153,0,B209,keamanan siber|kecerdasan buatan
+M153,1,B164,keamanan siber|kecerdasan buatan
+M153,2,B214,keamanan siber|kecerdasan buatan
+M153,3,B192,keamanan siber|kecerdasan buatan
+M153,4,B195,keamanan siber|kecerdasan buatan
+M153,5,B012,keamanan siber|kecerdasan buatan
+M153,6,B218,keamanan siber|kecerdasan buatan
+M153,7,B255,keamanan siber|kecerdasan buatan
+M153,8,B038,keamanan siber|kecerdasan buatan
+M153,9,B201,keamanan siber|kecerdasan buatan
+M153,10,B185,keamanan siber|kecerdasan buatan
+M154,0,B058,pemrograman web|basis data
+M154,1,B150,pemrograman web|basis data
+M154,2,B148,pemrograman web|basis data
+M154,3,B051,pemrograman web|basis data
+M154,4,B121,pemrograman web|basis data
+M155,0,B112,jaringan komputer|rekayasa perangkat lunak
+M155,1,B190,jaringan komputer|rekayasa perangkat lunak
+M155,2,B170,jaringan komputer|rekayasa perangkat lunak
+M155,3,B100,jaringan komputer|rekayasa perangkat lunak
+M155,4,B077,jaringan komputer|rekayasa perangkat lunak
+M155,5,B304,jaringan komputer|rekayasa perangkat lunak
+M155,6,B102,jaringan komputer|rekayasa perangkat lunak
+M155,7,B150,jaringan komputer|rekayasa perangkat lunak
+M155,8,B164,jaringan komputer|rekayasa perangkat lunak
+M155,9,B168,jaringan komputer|rekayasa perangkat lunak
+M155,10,B108,jaringan komputer|rekayasa perangkat lunak
+M155,11,B171,jaringan komputer|rekayasa perangkat lunak
+M156,0,B276,jaringan komputer|matematika komputasi
+M156,1,B148,jaringan komputer|matematika komputasi
+M156,2,B288,jaringan komputer|matematika komputasi
+M156,3,B302,jaringan komputer|matematika komputasi
+M156,4,B094,jaringan komputer|matematika komputasi
+M156,5,B087,jaringan komputer|matematika komputasi
+M156,6,B100,jaringan komputer|matematika komputasi
+M156,7,B133,jaringan komputer|matematika komputasi
+M156,8,B281,jaringan komputer|matematika komputasi
+M157,0,B087,rekayasa perangkat lunak|pemrograman web
+M157,1,B133,rekayasa perangkat lunak|pemrograman web
+M157,2,B148,rekayasa perangkat lunak|pemrograman web
+M157,3,B118,rekayasa perangkat lunak|pemrograman web
+M157,4,B172,rekayasa perangkat lunak|pemrograman web
+M157,5,B140,rekayasa perangkat lunak|pemrograman web
+M157,6,B132,rekayasa perangkat lunak|pemrograman web
+M157,7,B170,rekayasa perangkat lunak|pemrograman web
+M157,8,B121,rekayasa perangkat lunak|pemrograman web
+M157,9,B192,rekayasa perangkat lunak|pemrograman web
+M158,0,B214,basis data|keamanan siber
+M158,1,B093,basis data|keamanan siber
+M158,2,B206,basis data|keamanan siber
+M158,3,B194,basis data|keamanan siber
+M158,4,B071,basis data|keamanan siber
+M158,5,B043,basis data|keamanan siber
+M158,6,B192,basis data|keamanan siber
+M158,7,B058,basis data|keamanan siber
+M158,8,B207,basis data|keamanan siber
+M158,9,B221,basis data|keamanan siber
+M159,0,B229,kecerdasan buatan|keamanan siber
+M159,1,B011,kecerdasan buatan|keamanan siber
+M159,2,B034,kecerdasan buatan|keamanan siber
+M159,3,B192,kecerdasan buatan|keamanan siber
+M159,4,B165,kecerdasan buatan|keamanan siber
+M159,5,B298,kecerdasan buatan|keamanan siber
+M160,0,B058,jaringan komputer|basis data
+M160,1,B207,jaringan komputer|basis data
+M160,2,B045,jaringan komputer|basis data
+M160,3,B201,jaringan komputer|basis data
+M160,4,B111,jaringan komputer|basis data
+M161,0,B293,matematika komputasi|jaringan komputer
+M161,1,B077,matematika komputasi|jaringan komputer
+M161,2,B189,matematika komputasi|jaringan komputer
+M161,3,B083,matematika komputasi|jaringan komputer
+M161,4,B114,matematika komputasi|jaringan komputer
+M161,5,B202,matematika komputasi|jaringan komputer
+M162,0,B169,rekayasa perangkat lunak|pemrograman web
+M162,1,B198,rekayasa perangkat lunak|pemrograman web
+M162,2,B081,rekayasa perangkat lunak|pemrograman web
+M162,3,B148,rekayasa perangkat lunak|pemrograman web
+M162,4,B128,rekayasa perangkat lunak|pemrograman web
+M162,5,B171,rekayasa perangkat lunak|pemrograman web
+M162,6,B186,rekayasa perangkat lunak|pemrograman web
+M163,0,B242,grafika multimedia|matematika komputasi
+M163,1,B203,grafika multimedia|matematika komputasi
+M163,2,B148,grafika multimedia|matematika komputasi
+M163,3,B238,grafika multimedia|matematika komputasi
+M164,0,B214,jaringan komputer|keamanan siber
+M164,1,B201,jaringan komputer|keamanan siber
+M164,2,B206,jaringan komputer|keamanan siber
+M164,3,B083,jaringan komputer|keamanan siber
+M164,4,B215,jaringan komputer|keamanan siber
+M164,5,B223,jaringan komputer|keamanan siber
+M164,6,B210,jaringan komputer|keamanan siber
+M164,7,B148,jaringan komputer|keamanan siber
+M164,8,B064,jaringan komputer|keamanan siber
+M164,9,B258,jaringan komputer|keamanan siber
+M164,10,B194,jaringan komputer|keamanan siber
+M164,11,B107,jaringan komputer|keamanan siber
+M165,0,B171,rekayasa perangkat lunak|grafika multimedia
+M165,1,B169,rekayasa perangkat lunak|grafika multimedia
+M165,2,B172,rekayasa perangkat lunak|grafika multimedia
+M165,3,B174,rekayasa perangkat lunak|grafika multimedia
+M165,4,B252,rekayasa perangkat lunak|grafika multimedia
+M165,5,B018,rekayasa perangkat lunak|grafika multimedia
+M165,6,B237,rekayasa perangkat lunak|grafika multimedia
+M165,7,B190,rekayasa perangkat lunak|grafika multimedia
+M165,8,B234,rekayasa perangkat lunak|grafika multimedia
+M165,9,B081,rekayasa perangkat lunak|grafika multimedia
+M166,0,B026,rekayasa perangkat lunak|kecerdasan buatan
+M166,1,B187,rekayasa perangkat lunak|kecerdasan buatan
+M166,2,B214,rekayasa perangkat lunak|kecerdasan buatan
+M166,3,B023,rekayasa perangkat lunak|kecerdasan buatan
+M167,0,B181,rekayasa perangkat lunak|jaringan komputer
+M167,1,B186,rekayasa perangkat lunak|jaringan komputer
+M167,2,B171,rekayasa perangkat lunak|jaringan komputer
+M167,3,B281,rekayasa perangkat lunak|jaringan komputer
+M167,4,B088,rekayasa perangkat lunak|jaringan komputer
+M167,5,B094,rekayasa perangkat lunak|jaringan komputer
+M167,6,B190,rekayasa perangkat lunak|jaringan komputer
+M167,7,B279,rekayasa perangkat lunak|jaringan komputer
+M168,0,B150,jaringan komputer|rekayasa perangkat lunak
+M168,1,B260,jaringan komputer|rekayasa perangkat lunak
+M168,2,B034,jaringan komputer|rekayasa perangkat lunak
+M168,3,B169,jaringan komputer|rekayasa perangkat lunak
+M168,4,B177,jaringan komputer|rekayasa perangkat lunak
+M168,5,B179,jaringan komputer|rekayasa perangkat lunak
+M169,0,B293,basis data|matematika komputasi
+M169,1,B058,basis data|matematika komputasi
+M169,2,B083,basis data|matematika komputasi
+M169,3,B288,basis data|matematika komputasi
+M169,4,B101,basis data|matematika komputasi
+M169,5,B148,basis data|matematika komputasi
+M169,6,B050,basis data|matematika komputasi
+M169,7,B286,basis data|matematika komputasi
+M169,8,B042,basis data|matematika komputasi
+M169,9,B299,basis data|matematika komputasi
+M169,10,B056,basis data|matematika komputasi
+M170,0,B165,rekayasa perangkat lunak|jaringan komputer
+M170,1,B128,rekayasa perangkat lunak|jaringan komputer
+M170,2,B164,rekayasa perangkat lunak|jaringan komputer
+M170,3,B171,rekayasa perangkat lunak|jaringan komputer
+M171,0,B174,kecerdasan buatan|rekayasa perangkat lunak
+M171,1,B172,kecerdasan buatan|rekayasa perangkat lunak
+M171,2,B163,kecerdasan buatan|rekayasa perangkat lunak
+M171,3,B015,kecerdasan buatan|rekayasa perangkat lunak
+M171,4,B148,kecerdasan buatan|rekayasa perangkat lunak
+M171,5,B190,kecerdasan buatan|rekayasa perangkat lunak
+M171,6,B182,kecerdasan buatan|rekayasa perangkat lunak
+M171,7,B156,kecerdasan buatan|rekayasa perangkat lunak
+M171,8,B214,kecerdasan buatan|rekayasa perangkat lunak
+M171,9,B038,kecerdasan buatan|rekayasa perangkat lunak
+M171,10,B023,kecerdasan buatan|rekayasa perangkat lunak
+M171,11,B171,kecerdasan buatan|rekayasa perangkat lunak
+M172,0,B298,jaringan komputer|matematika komputasi
+M172,1,B214,jaringan komputer|matematika komputasi
+M172,2,B293,jaringan komputer|matematika komputasi
+M172,3,B285,jaringan komputer|matematika komputasi
+M172,4,B087,jaringan komputer|matematika komputasi
+M172,5,B083,jaringan komputer|matematika komputasi
+M172,6,B094,jaringan komputer|matematika komputasi
+M173,0,B236,matematika komputasi|rekayasa perangkat lunak
+M173,1,B098,matematika komputasi|rekayasa perangkat lunak
+M173,2,B179,matematika komputasi|rekayasa perangkat lunak
+M173,3,B171,matematika komputasi|rekayasa perangkat lunak
+M173,4,B141,matematika komputasi|rekayasa perangkat lunak
+M174,0,B107,rekayasa perangkat lunak|matematika komputasi
+M174,1,B158,rekayasa perangkat lunak|matematika komputasi
+M174,2,B276,rekayasa perangkat lunak|matematika komputasi
+M174,3,B278,rekayasa perangkat lunak|matematika komputasi
+M174,4,B188,rekayasa perangkat lunak|matematika komputasi
+M174,5,B168,rekayasa perangkat lunak|matematika komputasi
+M175,0,B031,kecerdasan buatan|grafika multimedia
+M175,1,B251,kecerdasan buatan|grafika multimedia
+M175,2,B262,kecerdasan buatan|grafika multimedia
+M175,3,B215,kecerdasan buatan|grafika multimedia
+M176,0,B222,rekayasa perangkat lunak|keamanan siber
+M176,1,B148,rekayasa perangkat lunak|keamanan siber
+M176,2,B197,rekayasa perangkat lunak|keamanan siber
+M176,3,B190,rekayasa perangkat lunak|keamanan siber
+M176,4,B011,rekayasa perangkat lunak|keamanan siber
+M176,5,B150,rekayasa perangkat lunak|keamanan siber
+M176,6,B167,rekayasa perangkat lunak|keamanan siber
+M176,7,B171,rekayasa perangkat lunak|keamanan siber
+M176,8,B174,rekayasa perangkat lunak|keamanan siber
+M176,9,B199,rekayasa perangkat lunak|keamanan siber
+M176,10,B291,rekayasa perangkat lunak|keamanan siber
+M176,11,B214,rekayasa perangkat lunak|keamanan siber
+M177,0,B094,pemrograman web|jaringan komputer
+M177,1,B011,pemrograman web|jaringan komputer
+M177,2,B143,pemrograman web|jaringan komputer
+M177,3,B107,pemrograman web|jaringan komputer
+M177,4,B174,pemrograman web|jaringan komputer
+M177,5,B100,pemrograman web|jaringan komputer
+M177,6,B148,pemrograman web|jaringan komputer
+M177,7,B150,pemrograman web|jaringan komputer
+M178,0,B190,rekayasa perangkat lunak|basis data
+M178,1,B053,rekayasa perangkat lunak|basis data
+M178,2,B061,rekayasa perangkat lunak|basis data
+M178,3,B058,rekayasa perangkat lunak|basis data
+M179,0,B192,keamanan siber|matematika komputasi
+M179,1,B286,keamanan siber|matematika komputasi
+M179,2,B291,keamanan siber|matematika komputasi
+M179,3,B118,keamanan siber|matematika komputasi
+M179,4,B207,keamanan siber|matematika komputasi
+M179,5,B214,keamanan siber|matematika komputasi
+M179,6,B171,keamanan siber|matematika komputasi
+M179,7,B087,keamanan siber|matematika komputasi
+M179,8,B202,keamanan siber|matematika komputasi
+M180,0,B016,kecerdasan buatan|jaringan komputer
+M180,1,B026,kecerdasan buatan|jaringan komputer
+M180,2,B114,kecerdasan buatan|jaringan komputer
+M180,3,B202,kecerdasan buatan|jaringan komputer
+M180,4,B011,kecerdasan buatan|jaringan komputer
+M180,5,B103,kecerdasan buatan|jaringan komputer
+M180,6,B249,kecerdasan buatan|jaringan komputer
+M181,0,B249,grafika multimedia|basis data
+M181,1,B094,grafika multimedia|basis data
+M181,2,B060,grafika multimedia|basis data
+M181,3,B165,grafika multimedia|basis data
+M182,0,B048,basis data|matematika komputasi
+M182,1,B133,basis data|matematika komputasi
+M182,2,B214,basis data|matematika komputasi
+M182,3,B174,basis data|matematika komputasi
+M182,4,B069,basis data|matematika komputasi
+M182,5,B279,basis data|matematika komputasi
+M182,6,B148,basis data|matematika komputasi
+M182,7,B276,basis data|matematika komputasi
+M183,0,B150,pemrograman web|matematika komputasi
+M183,1,B280,pemrograman web|matematika komputasi
+M183,2,B293,pemrograman web|matematika komputasi
+M183,3,B296,pemrograman web|matematika komputasi
+M183,4,B148,pemrograman web|matematika komputasi
+M183,5,B278,pemrograman web|matematika komputasi
+M183,6,B300,pemrograman web|matematika komputasi
+M183,7,B145,pemrograman web|matematika komputasi
+M183,8,B140,pemrograman web|matematika komputasi
+M183,9,B118,pemrograman web|matematika komputasi
+M183,10,B171,pemrograman web|matematika komputasi
+M183,11,B214,pemrograman web|matematika komputasi
+M184,0,B141,kecerdasan buatan|pemrograman web
+M184,1,B118,kecerdasan buatan|pemrograman web
+M184,2,B017,kecerdasan buatan|pemrograman web
+M184,3,B019,kecerdasan buatan|pemrograman web
+M184,4,B148,kecerdasan buatan|pemrograman web
+M184,5,B139,kecerdasan buatan|pemrograman web
+M184,6,B010,kecerdasan buatan|pemrograman web
+M184,7,B011,kecerdasan buatan|pemrograman web
+M184,8,B005,kecerdasan buatan|pemrograman web
+M185,0,B137,jaringan komputer|pemrograman web
+M185,1,B089,jaringan komputer|pemrograman web
+M185,2,B148,jaringan komputer|pemrograman web
+M185,3,B150,jaringan komputer|pemrograman web
+M185,4,B077,jaringan komputer|pemrograman web
+M185,5,B279,jaringan komputer|pemrograman web
+M185,6,B136,jaringan komputer|pemrograman web
+M186,0,B139,kecerdasan buatan|basis data
+M186,1,B011,kecerdasan buatan|basis data
+M186,2,B203,kecerdasan buatan|basis data
+M186,3,B061,kecerdasan buatan|basis data
+M186,4,B053,kecerdasan buatan|basis data
+M186,5,B033,kecerdasan buatan|basis data
+M187,0,B236,pemrograman web|basis data
+M187,1,B171,pemrograman web|basis data
+M187,2,B058,pemrograman web|basis data
+M187,3,B148,pemrograman web|basis data
+M187,4,B055,pemrograman web|basis data
+M187,5,B296,pemrograman web|basis data
+M187,6,B289,pemrograman web|basis data
+M187,7,B139,pemrograman web|basis data
+M187,8,B231,pemrograman web|basis data
+M187,9,B071,pemrograman web|basis data
+M187,10,B061,pemrograman web|basis data
+M187,11,B075,pemrograman web|basis data
+M188,0,B018,basis data|kecerdasan buatan
+M188,1,B062,basis data|kecerdasan buatan
+M188,2,B056,basis data|kecerdasan buatan
+M188,3,B007,basis data|kecerdasan buatan
+M188,4,B057,basis data|kecerdasan buatan
+M188,5,B029,basis data|kecerdasan buatan
+M188,6,B031,basis data|kecerdasan buatan
+M189,0,B100,rekayasa perangkat lunak|jaringan komputer
+M189,1,B067,rekayasa perangkat lunak|jaringan komputer
+M189,2,B167,rekayasa perangkat lunak|jaringan komputer
+M189,3,B095,rekayasa perangkat lunak|jaringan komputer
+M189,4,B171,rekayasa perangkat lunak|jaringan komputer
+M189,5,B011,rekayasa perangkat lunak|jaringan komputer
+M189,6,B083,rekayasa perangkat lunak|jaringan komputer
+M189,7,B295,rekayasa perangkat lunak|jaringan komputer
+M190,0,B148,keamanan siber|pemrograman web
+M190,1,B207,keamanan siber|pemrograman web
+M190,2,B223,keamanan siber|pemrograman web
+M190,3,B197,keamanan siber|pemrograman web
+M190,4,B099,keamanan siber|pemrograman web
+M190,5,B215,keamanan siber|pemrograman web
+M190,6,B053,keamanan siber|pemrograman web
+M190,7,B170,keamanan siber|pemrograman web
+M190,8,B298,keamanan siber|pemrograman web
+M191,0,B026,basis data|kecerdasan buatan
+M191,1,B148,basis data|kecerdasan buatan
+M191,2,B013,basis data|kecerdasan buatan
+M191,3,B038,basis data|kecerdasan buatan
+M191,4,B018,basis data|kecerdasan buatan
+M191,5,B031,basis data|kecerdasan buatan
+M191,6,B116,basis data|kecerdasan buatan
+M191,7,B006,basis data|kecerdasan buatan
+M191,8,B016,basis data|kecerdasan buatan
+M191,9,B011,basis data|kecerdasan buatan
+M191,10,B022,basis data|kecerdasan buatan
+M191,11,B051,basis data|kecerdasan buatan
+M192,0,B148,matematika komputasi|basis data
+M192,1,B064,matematika komputasi|basis data
+M192,2,B291,matematika komputasi|basis data
+M192,3,B293,matematika komputasi|basis data
+M192,4,B244,matematika komputasi|basis data
+M192,5,B040,matematika komputasi|basis data
+M192,6,B065,matematika komputasi|basis data
+M192,7,B011,matematika komputasi|basis data
+M192,8,B007,matematika komputasi|basis data
+M192,9,B068,matematika komputasi|basis data
+M192,10,B214,matematika komputasi|basis data
+M192,11,B071,matematika komputasi|basis data
+M193,0,B150,matematika komputasi|basis data
+M193,1,B303,matematika komputasi|basis data
+M193,2,B176,matematika komputasi|basis data
+M193,3,B201,matematika komputasi|basis data
+M193,4,B300,matematika komputasi|basis data
+M193,5,B268,matematika komputasi|basis data
+M193,6,B214,matematika komputasi|basis data
+M194,0,B165,rekayasa perangkat lunak|basis data
+M194,1,B076,rekayasa perangkat lunak|basis data
+M194,2,B056,rekayasa perangkat lunak|basis data
+M194,3,B053,rekayasa perangkat lunak|basis data
+M194,4,B161,rekayasa perangkat lunak|basis data
+M195,0,B051,pemrograman web|keamanan siber
+M195,1,B214,pemrograman web|keamanan siber
+M195,2,B148,pemrograman web|keamanan siber
+M195,3,B206,pemrograman web|keamanan siber
+M195,4,B171,pemrograman web|keamanan siber
+M195,5,B139,pemrograman web|keamanan siber
+M195,6,B197,pemrograman web|keamanan siber
+M195,7,B292,pemrograman web|keamanan siber
+M195,8,B129,pemrograman web|keamanan siber
+M195,9,B192,pemrograman web|keamanan siber
+M196,0,B041,kecerdasan buatan|pemrograman web
+M196,1,B148,kecerdasan buatan|pemrograman web
+M196,2,B139,kecerdasan buatan|pemrograman web
+M196,3,B167,kecerdasan buatan|pemrograman web
+M196,4,B150,kecerdasan buatan|pemrograman web
+M196,5,B031,kecerdasan buatan|pemrograman web
+M196,6,B130,kecerdasan buatan|pemrograman web
+M196,7,B121,kecerdasan buatan|pemrograman web
+M197,0,B085,basis data|rekayasa perangkat lunak
+M197,1,B058,basis data|rekayasa perangkat lunak
+M197,2,B186,basis data|rekayasa perangkat lunak
+M197,3,B190,basis data|rekayasa perangkat lunak
+M197,4,B136,basis data|rekayasa perangkat lunak
+M197,5,B165,basis data|rekayasa perangkat lunak
+M197,6,B150,basis data|rekayasa perangkat lunak
+M197,7,B041,basis data|rekayasa perangkat lunak
+M197,8,B189,basis data|rekayasa perangkat lunak
+M197,9,B193,basis data|rekayasa perangkat lunak
+M198,0,B061,rekayasa perangkat lunak|basis data
+M198,1,B057,rekayasa perangkat lunak|basis data
+M198,2,B133,rekayasa perangkat lunak|basis data
+M198,3,B171,rekayasa perangkat lunak|basis data
+M198,4,B070,rekayasa perangkat lunak|basis data
+M198,5,B058,rekayasa perangkat lunak|basis data
+M198,6,B180,rekayasa perangkat lunak|basis data
+M198,7,B040,rekayasa perangkat lunak|basis data
+M198,8,B069,rekayasa perangkat lunak|basis data
+M199,0,B214,jaringan komputer|grafika multimedia
+M199,1,B085,jaringan komputer|grafika multimedia
+M199,2,B083,jaringan komputer|grafika multimedia
+M199,3,B264,jaringan komputer|grafika multimedia
+M200,0,B240,grafika multimedia|keamanan siber
+M200,1,B214,grafika multimedia|keamanan siber
+M200,2,B215,grafika multimedia|keamanan siber
+M200,3,B251,grafika multimedia|keamanan siber
